@@ -1,0 +1,27 @@
+[package]
+name         = "osk-core"
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+license.workspace      = true
+repository.workspace   = true
+authors.workspace      = true
+publish.workspace      = true
+description  = "Algorithmic core of ki-osk: layouts, IMEs, gestures, prediction, emoji. Wayland-free; unit-testable on any platform. Its language data is ki-osk-lang-content's packs, read at runtime."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+serde                 = { workspace = true }
+serde_json            = { workspace = true }
+thiserror             = { workspace = true }
+log                   = { workspace = true }
+fst                   = { workspace = true }
+osk-data              = { workspace = true }
+flate2                = { workspace = true }
+unicode-segmentation  = { workspace = true }
+unicode-normalization = { workspace = true }
+
+[dev-dependencies]
+env_logger = { workspace = true }

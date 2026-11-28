@@ -1,0 +1,17 @@
+[package]
+name         = "osk-engine"
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+license.workspace      = true
+repository.workspace   = true
+authors.workspace      = true
+publish.workspace      = true
+description  = "The keyboard session of ki-osk: touches, keys and the field's text in, text actions out. No Wayland, files, threads or clock; builds for wasm32."
+
+[lib]
+path = "src/lib.rs"
+
+[dependencies]
+osk-core = { path = "../osk-core" }
+log      = { workspace = true }

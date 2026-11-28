@@ -1,0 +1,31 @@
+[package]
+name         = "toolbox"
+version.workspace      = true
+edition.workspace      = true
+rust-version.workspace = true
+license.workspace      = true
+repository.workspace   = true
+authors.workspace      = true
+publish.workspace      = true
+description  = "Developer tools for ki-osk: `bench` (per-keystroke, per-swipe and startup timings), `lang` (the pinned language data, lang.lock) and `eval-predict` (keystroke savings on held-out text)."
+
+# The language data (layouts, prediction lexicons and n-grams, the CJK
+# input tables, the emoji catalogue) is built by the language-content
+# repository's own builders and scripts, through the osk-data format crate
+# this workspace reads with.
+
+[dependencies]
+osk-core = { path = "../osk-core" }
+# `lang`: checks the pin, installs packs from it, re-pins — through the
+# format crate's own install code, so it accepts exactly what the
+# release's writer meant.
+osk-data = { workspace = true, features = ["install"] }
+anyhow   = { workspace = true }
+clap     = { workspace = true }
+# `eval-predict`: its results, compared across refreshes, are JSON.
+serde      = { workspace = true }
+serde_json = { workspace = true }
+
+[[bin]]
+name = "eval-predict"
+path = "src/bin/eval_predict.rs"

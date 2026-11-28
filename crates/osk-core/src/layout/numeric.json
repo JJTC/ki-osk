@@ -1,0 +1,181 @@
+{
+  "id": "numeric",
+  "name": "Numeric keypad",
+  "swipe_enabled": false,
+  "prediction_enabled": false,
+  "views": [
+    {
+      "id": "base",
+      "rows": [
+        {
+          "height_units": 1.0,
+          "keys": [
+            {
+              "width_units": 1.0,
+              "label": "1",
+              "output": {
+                "kind": "text",
+                "text": "1"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "2",
+              "output": {
+                "kind": "text",
+                "text": "2"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "3",
+              "output": {
+                "kind": "text",
+                "text": "3"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "⌫",
+              "output": {
+                "kind": "none"
+              },
+              "long_press": [],
+              "action": "backspace"
+            }
+          ]
+        },
+        {
+          "height_units": 1.0,
+          "keys": [
+            {
+              "width_units": 1.0,
+              "label": "4",
+              "output": {
+                "kind": "text",
+                "text": "4"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "5",
+              "output": {
+                "kind": "text",
+                "text": "5"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "6",
+              "output": {
+                "kind": "text",
+                "text": "6"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "-",
+              "output": {
+                "kind": "text",
+                "text": "-"
+              },
+              "long_press": [],
+              "action": null
+            }
+          ]
+        },
+        {
+          "height_units": 1.0,
+          "keys": [
+            {
+              "width_units": 1.0,
+              "label": "7",
+              "output": {
+                "kind": "text",
+                "text": "7"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "8",
+              "output": {
+                "kind": "text",
+                "text": "8"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "9",
+              "output": {
+                "kind": "text",
+                "text": "9"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": ".",
+              "output": {
+                "kind": "text",
+                "text": "."
+              },
+              "long_press": [],
+              "action": null
+            }
+          ]
+        },
+        {
+          "height_units": 1.0,
+          "keys": [
+            {
+              "width_units": 1.0,
+              "label": "ABC",
+              "output": {
+                "kind": "none"
+              },
+              "long_press": [],
+              "action": "globe"
+            },
+            {
+              "width_units": 2.0,
+              "label": "0",
+              "output": {
+                "kind": "text",
+                "text": "0"
+              },
+              "long_press": [],
+              "action": null
+            },
+            {
+              "width_units": 1.0,
+              "label": "⏎",
+              "output": {
+                "kind": "none"
+              },
+              "long_press": [],
+              "action": "enter"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "max_key_aspect": 1.25
+}

@@ -1,0 +1,37 @@
+name: Fetch the pinned language data
+description: >
+  Puts the language packs lang.lock pins in lang/, where the tests read
+  them, and checks every file against the pin. The data is cached by lang.lock's hash; anything
+  the cache lacks or holds wrong is downloaded again from the pinned
+  release, so a stale or damaged cache costs a download, never a pass.
+  Needs a Rust toolchain and the setup action's packages first (it
+  compiles `toolbox lang`). ki-osk-wayland's CI uses it too, with ki-osk
+  checked out in a directory beside its own (`dir`).
+
+inputs:
+  dir:
+    description: Where ki-osk is checked out, from the workspace's root.
+    default: .
+
+runs:
+  using: composite
+  steps:
+    - uses: actions/cache@v6
+      with:
+        path: ${{ inputs.dir }}/lang
+        key: lang-${{ hashFiles(format('{0}/lang.lock', inputs.dir)) }}
+
+    - name: Fetch what the cache lacks, then check it all
+      shell: sh
+      working-directory: ${{ inputs.dir }}
+      run: |
+        set -eu
+        lang="cargo run --locked --quiet -p toolbox --bin lang --"
+        dir=lang
+        if ! $lang check --tree "$dir" >/dev/null 2>&1; then
+          # Only a download needs curl, so it is installed here, when
+          # one is needed, rather than by every job's setup.
+          apk add --no-cache curl
+          $lang install --upstream --into "$dir"
+        fi
+        $lang check --tree "$dir"

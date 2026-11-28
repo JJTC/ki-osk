@@ -1,0 +1,187 @@
+name: CI
+
+# Gates for ki-osk's core: osk-core, osk-engine and the toolbox.
+# The keyboards built on it gate themselves, each
+# against this repository's main branch checked out beside it: the
+# Wayland daemon in ki-osk-wayland, the Android keyboard in
+# ki-osk-android.
+#
+# Everything builds on **Alpine/musl**, in `rust:1.100-alpine`, the image
+# the Wayland daemon's CI and its local check image use too: the kiosk
+# runs Alpine. (GitHub's hosted runners are Ubuntu VMs; only the
+# container they run our jobs in is ours to pick.)
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  # Keep in sync with rust-toolchain.toml. If they ever drift, rustup
+  # just downloads the pinned toolchain into the image — slower, still
+  # correct, since rust-toolchain.toml stays the single source of truth.
+  RUST_IMAGE: rust:1.100-alpine
+  CARGO_TERM_COLOR: always
+  CARGO_INCREMENTAL: "0"
+  CARGO_PROFILE_DEV_DEBUG: "0"
+  # The rust image puts CARGO_HOME at /usr/local/cargo, outside the
+  # workspace and therefore out of reach of actions/cache.
+  CARGO_HOME: ${{ github.workspace }}/.cargo-home
+
+jobs:
+  fmt:
+    name: rustfmt
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - name: Show toolchain
+        shell: sh
+        run: cargo --version && cargo fmt --version
+      - shell: sh
+        run: cargo fmt --all --check
+
+  # The `make clippy` gate. osk-core has no features: nothing is compiled
+  # in, every language's data is read where its packs are installed.
+  clippy:
+    name: clippy
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          cache-key: clippy
+      - shell: sh
+        run: cargo clippy --locked --workspace --all-targets -- -D warnings
+
+  test:
+    name: test
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          cache-key: test
+      # The tests read the language data lang.lock pins — the layouts
+      # too — every file checked against it; a data file that is missing
+      # or other than pinned fails here rather than as a puzzling test
+      # failure. The layouts' own checks are the data repository's.
+      - uses: ./.github/actions/lang
+      - name: cargo test --workspace
+        shell: sh
+        run: cargo test --workspace --locked
+
+  # The keyboard session reads no file, starts no thread and asks no
+  # clock, so it builds where none of those exist: what keeps osk-engine
+  # fit to be driven by an Android IME or from a web page. Checked, as the
+  # feature builds are, not run.
+  wasm:
+    name: check (osk-engine, wasm32)
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          cache-key: wasm
+      - shell: sh
+        run: |
+          rustup target add wasm32-unknown-unknown
+          cargo check --locked -p osk-engine --target wasm32-unknown-unknown
+
+  # There is no separate MSRV job: Cargo.toml's `rust-version` is equal to
+  # the toolchain rust-toolchain.toml pins, so every other job compiles at
+  # the MSRV already and a `cargo +<msrv> check` would only duplicate them
+  # (while re-downloading a second toolchain — see rust-toolchain.toml).
+  # What still needs guarding is that the three pins do not drift apart.
+  version-pins:
+    name: version pins agree
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - name: rust-version == rust-toolchain channel == image tag
+        shell: sh
+        run: |
+          set -eu
+          # `rust-version = "1.100"` (x.y) vs `channel = "1.100.0"` (x.y.z):
+          # compare on the x.y prefix, which is what MSRV is expressed in.
+          msrv=$(sed -n 's/^rust-version *= *"\([^"]*\)".*/\1/p' Cargo.toml)
+          chan=$(sed -n 's/^channel *= *"\([^"]*\)".*/\1/p' rust-toolchain.toml)
+          img=$(sed -n 's|^ *RUST_IMAGE: *rust:\([0-9.]*\)-alpine.*|\1|p' \
+                  .github/workflows/ci.yml)
+          echo "rust-version=$msrv  channel=$chan  image=$img"
+          test -n "$msrv" && test -n "$chan" && test -n "$img"
+          chan_xy=${chan%.*}
+          test "$msrv" = "$chan_xy" || {
+            echo "Cargo.toml rust-version ($msrv) != rust-toolchain channel ($chan)"
+            exit 1; }
+          test "$msrv" = "$img" || {
+            echo "rust-version ($msrv) != RUST_IMAGE tag ($img)"; exit 1; }
+          # `container:` cannot reference the env context, so each job
+          # repeats the image tag literally; they must all match RUST_IMAGE.
+          # Anchor to the YAML key or this grep matches its own source.
+          decl='^[[:space:]]*container:[[:space:]]*rust:'
+          stray=$(grep -E "$decl" .github/workflows/ci.yml \
+                    | grep -cvE "$decl$img-alpine[[:space:]]*\$" || true)
+          test "$stray" -eq 0 || {
+            echo "$stray job(s) declare a container tag other than rust:$img-alpine"
+            grep -nE "$decl" .github/workflows/ci.yml
+            exit 1; }
+          # The pinned toolchain must be the one the image already ships,
+          # or every job pays a full toolchain download.
+          rustup toolchain list | grep -q "^$chan-" || {
+            echo "image does not ship $chan; jobs would re-download a toolchain"
+            rustup toolchain list
+            exit 1; }
+
+  supply-chain:
+    name: supply chain (advisories + licenses)
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      # Deliberately NOT ./.github/actions/setup: this job never
+      # compiles the tree, so it wants neither the C toolchain nor a
+      # cargo cache keyed on it.
+      - name: Install cargo-deny
+        shell: sh
+        run: |
+          set -eu
+          # Pinned release tarball + checksum rather than
+          # `cargo install` (which costs minutes of compile per run) or
+          # cargo-deny-action (a JavaScript action, and JS actions in an
+          # Alpine container are a known-sharp edge: ki-osk-wayland's
+          # aarch64 job works around it).
+          #
+          # musl build, matching the container. Bump VERSION and SHA256
+          # together; a stale checksum fails closed.
+          VERSION=0.20.2
+          SHA256=9f12ed4c49936e09b48bf862b595cde2fe64fcbd9d74dfacac6131ca824c8d5f
+          base=cargo-deny-$VERSION-x86_64-unknown-linux-musl
+          apk add --no-cache curl git
+          curl -sSfL -o deny.tar.gz \
+            "https://github.com/EmbarkStudios/cargo-deny/releases/download/$VERSION/$base.tar.gz"
+          echo "$SHA256  deny.tar.gz" | sha256sum -c -
+          tar xzf deny.tar.gz
+          install -m 0755 "$base/cargo-deny" /usr/local/bin/cargo-deny
+          rm -rf deny.tar.gz "$base"
+          cargo-deny --version
+      - name: cargo deny check
+        shell: sh
+        # Four checks, configured in deny.toml: `advisories` (RustSec
+        # vulnerabilities + yanked crates, hard fail), `licenses`
+        # (explicit permissive allow-list — the code ships MIT),
+        # `bans` (wildcard requirements) and `sources` (crates.io, plus the
+        # one git tag osk-data comes from).
+        #
+        # It can fail with no change to the tree: an advisory published
+        # for a locked crate fails it.
+        run: cargo deny check

@@ -1,0 +1,47 @@
+name: Set up ki-osk build environment
+description: >
+  Installs the Alpine packages the core builds with and restores the
+  cargo cache. Runs inside the `rust:<ver>-alpine` container the CI jobs
+  declare, so CI links against musl as the kiosk does.
+
+inputs:
+  cache-key:
+    description: Distinguishes this job's cargo cache from the others.
+    required: true
+
+runs:
+  using: composite
+  steps:
+    # The core links nothing from the system: a C compiler and musl's
+    # headers are for the linker and any build script that compiles C.
+    # git is for cargo's git dependency (osk-data, by tag). No fonts and
+    # no libxkbcommon: those are the Wayland daemon's, in ki-osk-wayland.
+    - name: Install build dependencies
+      shell: sh
+      run: |
+        set -eu
+        apk add --no-cache musl-dev gcc git
+        # GNU tar and zstd for actions/cache, which saves with options
+        # busybox's tar does not have (`--posix`).
+        apk add --no-cache tar zstd
+
+    - name: Show toolchain
+      shell: sh
+      run: |
+        set -eu
+        rustc --version
+        cargo --version
+
+    - uses: actions/cache@v6
+      with:
+        # CARGO_HOME is redirected into the workspace (see the workflow's
+        # env block) because the rust image's default lives outside it at
+        # /usr/local/cargo, which the cache action cannot reach.
+        path: |
+          .cargo-home/registry/index
+          .cargo-home/registry/cache
+          .cargo-home/git/db
+          target
+        key: cargo-alpine-${{ inputs.cache-key }}-${{ hashFiles('**/Cargo.lock') }}
+        restore-keys: |
+          cargo-alpine-${{ inputs.cache-key }}-

@@ -1,0 +1,76 @@
+# cargo-deny configuration: the supply-chain gate. Run it as CI does:
+#
+#   cargo deny check
+#
+# `cargo test` stays green across an advisory; this does not.
+
+[graph]
+# Every feature: an advisory in a non-default feature's tree is invisible
+# to a default-features scan.
+all-features = true
+
+[output]
+feature-depth = 1
+
+[advisories]
+# A crate pulled from a registry after its version was yanked is a
+# reproducibility hole as much as a security one.
+yanked = "deny"
+
+# Unmaintained advisories tolerated, each with its reason. Remove an
+# entry that has outlived its reason rather than renew it.
+#
+# postcard 1 (the asset codec, osk-data) depends on heapless 0.7, which
+# pulls atomic-polyfill only for targets without native atomics; it
+# leaves when postcard moves to heapless 0.8.
+ignore = [
+  "RUSTSEC-2023-0089",   # atomic-polyfill <- heapless 0.7 <- postcard
+                         # (target-gated; not built for x86_64/aarch64
+                         # musl or Android at all)
+]
+
+[licenses]
+# The code ships under MIT, so every dependency has
+# to be permissively licensed. This list is exactly what the tree
+# resolves to with `all-features = true` and nothing more — a new
+# license showing up is a decision for a human, which is the whole
+# point of enumerating rather than allowing a category.
+#
+# Note what is absent: no GPL, no LGPL, no MPL. (The Wayland daemon's
+# graph, in ki-osk-wayland, needs four more and meets an LGPL arm.)
+allow = [
+  "MIT",
+  "Apache-2.0",
+  "0BSD",
+  "Zlib",
+  "Unlicense",
+  # Unicode character data tables (ICU4X, idna). Permissive.
+  "Unicode-3.0",
+]
+confidence-threshold = 0.8
+
+[bans]
+# Duplicates are a size and compile-time matter here, not a correctness
+# one, and a tree comes to have legitimate ones from deps we do not
+# control. Warn so they stay visible; do not fail a build over somebody
+# else's version skew.
+multiple-versions = "warn"
+# A `*` version requirement cannot be audited — it means "whatever the
+# registry served that day".
+wildcards = "deny"
+# ...but the workspace's crates depend on each other by `path` with
+# no `version`, which is technically `*` and is exactly right for a
+# workspace that is never published to crates.io. Exempt those, so the
+# check keeps its teeth for the registry deps it is actually about.
+allow-wildcard-paths = true
+highlight = "all"
+
+[sources]
+# Everything comes from crates.io, except one deliberate git dependency:
+# osk-data, the language-data format, released by tag from the
+# language-content repository together with the data it reads. No other
+# git source and no vendored registry may appear unreviewed.
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]
+allow-git = ["https://github.com/jjtc/ki-osk-lang-content"]

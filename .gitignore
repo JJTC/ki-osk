@@ -1,0 +1,10 @@
+# Rust build caches.
+/target*/
+
+*.swp
+.DS_Store
+dist/
+
+# The language data, fetched by `make fetch-lang` from the release
+# lang.lock pins.
+/lang/

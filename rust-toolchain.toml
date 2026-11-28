@@ -1,0 +1,6 @@
+[toolchain]
+# The exact version, which the rust:1.100-alpine CI image ships: rustup
+# reads "1.100" as another toolchain and would download it. Keep in sync
+# with the RUST_IMAGE tag in .github/workflows/ci.yml.
+channel = "1.100.0"
+components = ["rustfmt", "clippy"]
