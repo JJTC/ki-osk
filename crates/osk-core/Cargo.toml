@@ -6,7 +6,7 @@ rust-version.workspace = true
 license.workspace      = true
 repository.workspace   = true
 authors.workspace      = true
-description  = "Algorithmic core of ki-osk: layouts, IMEs, gestures, prediction, emoji. Wayland-free; unit-testable on any platform. Its language data is ki-osk-lang-content's packs, read at runtime."
+description  = "Algorithmic core of ki-osk: layouts, IMEs, gestures, prediction, emoji. Its language data is ki-osk-lang-content's packs, read at runtime."
 keywords     = ["keyboard", "on-screen-keyboard", "input-method", "word-prediction", "swipe-typing"]
 categories   = ["text-processing", "internationalization", "accessibility"]
 # The tests read the language data a checkout fetches (`make fetch-lang`),
