@@ -7,7 +7,7 @@ members = [
 ]
 
 [workspace.package]
-version       = "0.1.0"
+version       = "0.1.1"
 edition       = "2024"
 # Equal to the toolchain rust-toolchain.toml pins, so every CI job is also
 # the MSRV gate and there is no separate older-rustc tolerance to drift.
@@ -15,23 +15,17 @@ rust-version  = "1.100"
 license       = "MIT"
 repository    = "https://github.com/jjtc/ki-osk"
 authors       = ["JJTC"]
-# None of the three crates is a library anyone consumes from crates.io —
-# they are the keyboard's core, host-testable (`osk-core`) and a session
-# any platform can drive (`osk-engine`), and its tools. The keyboards
-# built on them, ki-osk-wayland and ki-osk-android, take them by `path`
-# from a checkout beside theirs. Marking that explicitly stops an
-# accidental `cargo publish` (which for `osk-core` would ship a crate
-# without the language data its tests read) and lets cargo-deny's
-# `allow-wildcard-paths` apply, since it only exempts path deps in
-# crates that are not publishable.
-publish       = false
 
 [workspace.dependencies]
+# The keyboard's core, for osk-engine and the toolbox. osk-core and
+# osk-engine are on crates.io, released together under the workspace's
+# version: this one is that version too.
+osk-core           = { path = "crates/osk-core", version = "0.1.1" }
 # The language-data format: the KIOS codec and the asset types, shared
 # with the builders that write the files. It is released with the data,
-# one version for both: this tag and lang.lock name the same release
+# one version for both: this version and lang.lock name the same release
 # (`toolbox lang check` refuses them apart; `make bump-lang` moves both).
-osk-data           = { git = "https://github.com/jjtc/ki-osk-lang-content", tag = "v0.1.0" }
+osk-data           = "0.1.1"
 # pure-algorithm / data
 serde              = { version = "1", features = ["derive"] }
 serde_json         = "1"

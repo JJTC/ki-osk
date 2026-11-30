@@ -1,9 +1,9 @@
 # Convenience wrappers for ki-osk's core: osk-core, osk-engine and the
 # toolbox. Every target is a thin shell-out to cargo.
 #
-# The keyboards built on it are repositories of their own, each with a
-# checkout of this one beside it: ki-osk-wayland (the Wayland daemon, the
-# cage patch, the test VM) and ki-osk-android.
+# The keyboards built on it are repositories of their own, each taking
+# osk-core and osk-engine from crates.io: ki-osk-wayland (the Wayland
+# daemon, the cage patch, the test VM), ki-osk-android and ki-osk-wasm.
 
 .PHONY: help
 help:
@@ -88,8 +88,8 @@ clippy-all:
 # installed.
 #
 # The pin is in two places that name the same release: Cargo.toml takes
-# the osk-data format crate from its git tag, and lang.lock is its
-# packs.json -- every pack's manifest and every file's sha256 -- kept
+# the osk-data format crate from crates.io at that version, and lang.lock
+# is its packs.json -- every pack's manifest and every file's sha256 -- kept
 # verbatim, so a data bump is a reviewable diff. `toolbox lang` checks the
 # pin, installs packs from it and re-pins, through osk-data's own install
 # code; it writes nothing the pin does not describe.
@@ -149,15 +149,15 @@ eval-predict: $(if $(filter $(LANG),$(EVAL_DATA)),require-lang)
 	cargo run --release --quiet --locked -p toolbox --bin eval-predict -- measure \
 		--data $(EVAL_DATA) --eval $(EVAL) $(if $(EVAL_JSON),--json $(EVAL_JSON))
 
-# Move to another release, LANG_VERSION=x.y.z: osk-data's tag, lang.lock
-# (that release's packs.json) and the fetched data, then check they agree.
-# The keyboards built on this tree resolve osk-data in their own
-# Cargo.lock: after a bump, `cargo update -p osk-data` in each.
+# Move to another release, LANG_VERSION=x.y.z: osk-data's version,
+# lang.lock (that release's packs.json) and the fetched data, then check
+# they agree. The keyboards take the new osk-data with the osk-core
+# release that requires it.
 .PHONY: bump-lang
 bump-lang:
 	@test -n "$(LANG_VERSION)" || { echo "usage: make bump-lang LANG_VERSION=x.y.z"; exit 1; }
-	sed -i -E 's|^(osk-data +=.* tag = ")v[^"]+"|\1v$(LANG_VERSION)"|' Cargo.toml
-	cargo fetch --quiet
+	sed -i -E 's|^(osk-data +=[[:space:]]*")[^"]+"|\1$(LANG_VERSION)"|' Cargo.toml
+	cargo update --quiet -p osk-data --precise $(LANG_VERSION)
 	$(LANG_TOOL) pin --upstream $(LANG_VERSION)
 	$(MAKE) --no-print-directory fetch-lang check-lang
 

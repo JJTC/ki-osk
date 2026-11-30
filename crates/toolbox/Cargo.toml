@@ -6,7 +6,9 @@ rust-version.workspace = true
 license.workspace      = true
 repository.workspace   = true
 authors.workspace      = true
-publish.workspace      = true
+# The developer tools stay here; osk-core and osk-engine are the crates
+# on crates.io.
+publish      = false
 description  = "Developer tools for ki-osk: `bench` (per-keystroke, per-swipe and startup timings), `lang` (the pinned language data, lang.lock) and `eval-predict` (keystroke savings on held-out text)."
 
 # The language data (layouts, prediction lexicons and n-grams, the CJK
@@ -15,7 +17,7 @@ description  = "Developer tools for ki-osk: `bench` (per-keystroke, per-swipe an
 # this workspace reads with.
 
 [dependencies]
-osk-core = { path = "../osk-core" }
+osk-core = { workspace = true }
 # `lang`: checks the pin, installs packs from it, re-pins — through the
 # format crate's own install code, so it accepts exactly what the
 # release's writer meant.

@@ -6,12 +6,14 @@ rust-version.workspace = true
 license.workspace      = true
 repository.workspace   = true
 authors.workspace      = true
-publish.workspace      = true
 description  = "The keyboard session of ki-osk: touches, keys and the field's text in, text actions out. No Wayland, files, threads or clock; builds for wasm32."
+keywords     = ["keyboard", "on-screen-keyboard", "input-method", "virtual-keyboard"]
+categories   = ["text-processing", "accessibility", "wasm"]
+include      = ["/src", "/LICENSE"]
 
 [lib]
 path = "src/lib.rs"
 
 [dependencies]
-osk-core = { path = "../osk-core" }
+osk-core = { workspace = true }
 log      = { workspace = true }

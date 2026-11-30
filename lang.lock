@@ -1,12 +1,12 @@
 {
   "schema": 1,
-  "version": "0.1.0",
+  "version": "0.1.1",
   "packs": [
     {
       "schema": 1,
       "id": "ab",
       "name": "Abkhaz",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -62,7 +62,7 @@
       "schema": 1,
       "id": "abr",
       "name": "Abron",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -118,7 +118,7 @@
       "schema": 1,
       "id": "abs",
       "name": "Ambonese Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -174,7 +174,7 @@
       "schema": 1,
       "id": "ace",
       "name": "Acehnese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -230,7 +230,7 @@
       "schema": 1,
       "id": "acf",
       "name": "Saint Lucian Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -286,7 +286,7 @@
       "schema": 1,
       "id": "ach",
       "name": "Acholi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -342,7 +342,7 @@
       "schema": 1,
       "id": "ada",
       "name": "Dangme",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -398,7 +398,7 @@
       "schema": 1,
       "id": "ady",
       "name": "Adyghe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -454,7 +454,7 @@
       "schema": 1,
       "id": "af",
       "name": "Afrikaans",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -510,7 +510,7 @@
       "schema": 1,
       "id": "ahr",
       "name": "Ahirani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -607,7 +607,7 @@
       "schema": 1,
       "id": "ajg",
       "name": "Aja",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -663,7 +663,7 @@
       "schema": 1,
       "id": "ak",
       "name": "Akan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -719,7 +719,7 @@
       "schema": 1,
       "id": "alz",
       "name": "Alur",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -775,7 +775,7 @@
       "schema": 1,
       "id": "am",
       "name": "Amharic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -831,7 +831,7 @@
       "schema": 1,
       "id": "ami",
       "name": "Amis",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -887,7 +887,7 @@
       "schema": 1,
       "id": "an",
       "name": "Aragonese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -943,7 +943,7 @@
       "schema": 1,
       "id": "anp",
       "name": "Angika",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1040,7 +1040,7 @@
       "schema": 1,
       "id": "ar",
       "name": "Arabic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1106,7 +1106,7 @@
       "schema": 1,
       "id": "as",
       "name": "Assamese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1209,7 +1209,7 @@
       "schema": 1,
       "id": "ast",
       "name": "Asturian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1265,7 +1265,7 @@
       "schema": 1,
       "id": "av",
       "name": "Avar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1321,7 +1321,7 @@
       "schema": 1,
       "id": "awa",
       "name": "Awadhi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1418,7 +1418,7 @@
       "schema": 1,
       "id": "ay",
       "name": "Aymara",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1474,7 +1474,7 @@
       "schema": 1,
       "id": "az",
       "name": "Azerbaijani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1540,7 +1540,7 @@
       "schema": 1,
       "id": "azb",
       "name": "South Azerbaijani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1596,7 +1596,7 @@
       "schema": 1,
       "id": "ba",
       "name": "Bashkir",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1652,7 +1652,7 @@
       "schema": 1,
       "id": "ban",
       "name": "Balinese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1708,7 +1708,7 @@
       "schema": 1,
       "id": "bar",
       "name": "Bavarian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1764,7 +1764,7 @@
       "schema": 1,
       "id": "bas",
       "name": "Basaa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1820,7 +1820,7 @@
       "schema": 1,
       "id": "bbc",
       "name": "Batak Toba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1876,7 +1876,7 @@
       "schema": 1,
       "id": "bci",
       "name": "Baoulé",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1932,7 +1932,7 @@
       "schema": 1,
       "id": "bcl",
       "name": "Central Bikol",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -1988,7 +1988,7 @@
       "schema": 1,
       "id": "be",
       "name": "Belarusian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2054,7 +2054,7 @@
       "schema": 1,
       "id": "bem",
       "name": "Bemba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2110,7 +2110,7 @@
       "schema": 1,
       "id": "ber",
       "name": "Tamazight (Tifinagh)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2166,7 +2166,7 @@
       "schema": 1,
       "id": "bew",
       "name": "Betawi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2231,7 +2231,7 @@
       "schema": 1,
       "id": "bfy",
       "name": "Bagheli",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2337,7 +2337,7 @@
       "schema": 1,
       "id": "bg",
       "name": "Bulgarian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2403,7 +2403,7 @@
       "schema": 1,
       "id": "bgn",
       "name": "Western Balochi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2459,7 +2459,7 @@
       "schema": 1,
       "id": "bgq",
       "name": "Bagri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2565,7 +2565,7 @@
       "schema": 1,
       "id": "bho",
       "name": "Bhojpuri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2662,7 +2662,7 @@
       "schema": 1,
       "id": "bi",
       "name": "Bislama",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2718,7 +2718,7 @@
       "schema": 1,
       "id": "bin",
       "name": "Edo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2774,7 +2774,7 @@
       "schema": 1,
       "id": "bjn",
       "name": "Banjar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2830,7 +2830,7 @@
       "schema": 1,
       "id": "blk",
       "name": "Pa'O",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2897,7 +2897,7 @@
       "schema": 1,
       "id": "bm",
       "name": "Bambara",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -2953,7 +2953,7 @@
       "schema": 1,
       "id": "bn",
       "name": "Bengali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3060,7 +3060,7 @@
       "schema": 1,
       "id": "bns",
       "name": "Bundeli",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3157,7 +3157,7 @@
       "schema": 1,
       "id": "bo",
       "name": "Tibetan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3213,7 +3213,7 @@
       "schema": 1,
       "id": "bpr",
       "name": "Koronadal Blaan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3269,7 +3269,7 @@
       "schema": 1,
       "id": "bpy",
       "name": "Bishnupriya Manipuri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3366,7 +3366,7 @@
       "schema": 1,
       "id": "br",
       "name": "Breton",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3432,7 +3432,7 @@
       "schema": 1,
       "id": "brh",
       "name": "Brahui",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3529,7 +3529,7 @@
       "schema": 1,
       "id": "brx",
       "name": "Bodo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3631,7 +3631,7 @@
       "schema": 1,
       "id": "bs",
       "name": "Bosnian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3687,7 +3687,7 @@
       "schema": 1,
       "id": "bss",
       "name": "Akoose",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3743,7 +3743,7 @@
       "schema": 1,
       "id": "btm",
       "name": "Batak Mandailing",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3799,7 +3799,7 @@
       "schema": 1,
       "id": "bto",
       "name": "Rinconada Bikol",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3855,7 +3855,7 @@
       "schema": 1,
       "id": "bts",
       "name": "Batak Simalungun",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3911,7 +3911,7 @@
       "schema": 1,
       "id": "btx",
       "name": "Karo (Batak Karo)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -3967,7 +3967,7 @@
       "schema": 1,
       "id": "bum",
       "name": "Bulu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4023,7 +4023,7 @@
       "schema": 1,
       "id": "bxr",
       "name": "Buryat",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4079,7 +4079,7 @@
       "schema": 1,
       "id": "ca",
       "name": "Catalan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4145,7 +4145,7 @@
       "schema": 1,
       "id": "cce",
       "name": "Chopi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4201,7 +4201,7 @@
       "schema": 1,
       "id": "cdo",
       "name": "Eastern Min",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4257,7 +4257,7 @@
       "schema": 1,
       "id": "ce",
       "name": "Chechen",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4313,7 +4313,7 @@
       "schema": 1,
       "id": "ceb",
       "name": "Cebuano",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4369,7 +4369,7 @@
       "schema": 1,
       "id": "ch",
       "name": "Chamorro",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4425,7 +4425,7 @@
       "schema": 1,
       "id": "chw",
       "name": "Chuwabu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4481,7 +4481,7 @@
       "schema": 1,
       "id": "ckb",
       "name": "Central Kurdish (Sorani)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4537,7 +4537,7 @@
       "schema": 1,
       "id": "cnh",
       "name": "Hakha Chin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4593,7 +4593,7 @@
       "schema": 1,
       "id": "cnr",
       "name": "Montenegrin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4655,7 +4655,7 @@
       "schema": 1,
       "id": "co",
       "name": "Corsican",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4711,7 +4711,7 @@
       "schema": 1,
       "id": "cop",
       "name": "Coptic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4767,7 +4767,7 @@
       "schema": 1,
       "id": "cor",
       "name": "Cornish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4823,7 +4823,7 @@
       "schema": 1,
       "id": "crh",
       "name": "Crimean Tatar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4879,7 +4879,7 @@
       "schema": 1,
       "id": "crk",
       "name": "Plains Cree",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4935,7 +4935,7 @@
       "schema": 1,
       "id": "crs",
       "name": "Seychellois Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -4991,7 +4991,7 @@
       "schema": 1,
       "id": "cs",
       "name": "Czech",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5057,7 +5057,7 @@
       "schema": 1,
       "id": "csb",
       "name": "Kashubian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5113,7 +5113,7 @@
       "schema": 1,
       "id": "csw",
       "name": "Swampy Cree",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5169,7 +5169,7 @@
       "schema": 1,
       "id": "cu",
       "name": "Church Slavonic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5225,7 +5225,7 @@
       "schema": 1,
       "id": "cv",
       "name": "Chuvash",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5281,7 +5281,7 @@
       "schema": 1,
       "id": "cy",
       "name": "Welsh",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5337,7 +5337,7 @@
       "schema": 1,
       "id": "da",
       "name": "Danish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5403,7 +5403,7 @@
       "schema": 1,
       "id": "dag",
       "name": "Dagbani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5459,7 +5459,7 @@
       "schema": 1,
       "id": "dar",
       "name": "Dargwa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5515,7 +5515,7 @@
       "schema": 1,
       "id": "de",
       "name": "German",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5581,7 +5581,7 @@
       "schema": 1,
       "id": "dga",
       "name": "Dagaare",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5637,7 +5637,7 @@
       "schema": 1,
       "id": "dik",
       "name": "Dinka",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5693,7 +5693,7 @@
       "schema": 1,
       "id": "diq",
       "name": "Zazaki (Southern Zaza)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5749,7 +5749,7 @@
       "schema": 1,
       "id": "dje",
       "name": "Zarma",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5814,7 +5814,7 @@
       "schema": 1,
       "id": "dng",
       "name": "Dungan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5870,7 +5870,7 @@
       "schema": 1,
       "id": "dnj",
       "name": "Dan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -5926,7 +5926,7 @@
       "schema": 1,
       "id": "doi",
       "name": "Dogri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6028,7 +6028,7 @@
       "schema": 1,
       "id": "dsb",
       "name": "Lower Sorbian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6084,7 +6084,7 @@
       "schema": 1,
       "id": "dtp",
       "name": "Kadazandusun",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6140,7 +6140,7 @@
       "schema": 1,
       "id": "dty",
       "name": "Dotyali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6237,7 +6237,7 @@
       "schema": 1,
       "id": "dv",
       "name": "Dhivehi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6293,7 +6293,7 @@
       "schema": 1,
       "id": "dyu",
       "name": "Jula (Dioula)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6349,7 +6349,7 @@
       "schema": 1,
       "id": "dz",
       "name": "Dzongkha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6405,7 +6405,7 @@
       "schema": 1,
       "id": "ee",
       "name": "Ewe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6461,7 +6461,7 @@
       "schema": 1,
       "id": "efi",
       "name": "Efik",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6517,7 +6517,7 @@
       "schema": 1,
       "id": "egl",
       "name": "Emilian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6573,7 +6573,7 @@
       "schema": 1,
       "id": "el",
       "name": "Greek",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6660,7 +6660,7 @@
       "schema": 1,
       "id": "en",
       "name": "English",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6764,7 +6764,7 @@
       "schema": 1,
       "id": "eo",
       "name": "Esperanto",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6830,7 +6830,7 @@
       "schema": 1,
       "id": "es",
       "name": "Spanish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6912,7 +6912,7 @@
       "schema": 1,
       "id": "et",
       "name": "Estonian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -6978,7 +6978,7 @@
       "schema": 1,
       "id": "eu",
       "name": "Basque",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7044,7 +7044,7 @@
       "schema": 1,
       "id": "ewo",
       "name": "Ewondo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7100,7 +7100,7 @@
       "schema": 1,
       "id": "ext",
       "name": "Extremaduran",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7156,7 +7156,7 @@
       "schema": 1,
       "id": "fa",
       "name": "Persian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7243,7 +7243,7 @@
       "schema": 1,
       "id": "fat",
       "name": "Fante",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7299,7 +7299,7 @@
       "schema": 1,
       "id": "ff",
       "name": "Fula",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7355,7 +7355,7 @@
       "schema": 1,
       "id": "fi",
       "name": "Finnish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7421,7 +7421,7 @@
       "schema": 1,
       "id": "fil",
       "name": "Filipino",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7487,7 +7487,7 @@
       "schema": 1,
       "id": "fj",
       "name": "Fijian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7543,7 +7543,7 @@
       "schema": 1,
       "id": "fo",
       "name": "Faroese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7599,7 +7599,7 @@
       "schema": 1,
       "id": "fon",
       "name": "Fon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7655,7 +7655,7 @@
       "schema": 1,
       "id": "fr",
       "name": "French",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7721,7 +7721,7 @@
       "schema": 1,
       "id": "fur",
       "name": "Friulian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7777,7 +7777,7 @@
       "schema": 1,
       "id": "fy",
       "name": "West Frisian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7833,7 +7833,7 @@
       "schema": 1,
       "id": "ga",
       "name": "Irish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7889,7 +7889,7 @@
       "schema": 1,
       "id": "gag",
       "name": "Gagauz",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -7945,7 +7945,7 @@
       "schema": 1,
       "id": "gax",
       "name": "Southern Oromo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8001,7 +8001,7 @@
       "schema": 1,
       "id": "gbm",
       "name": "Garhwali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8098,7 +8098,7 @@
       "schema": 1,
       "id": "gcf",
       "name": "Guadeloupean Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8154,7 +8154,7 @@
       "schema": 1,
       "id": "gcr",
       "name": "Guianan Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8210,7 +8210,7 @@
       "schema": 1,
       "id": "gd",
       "name": "Scottish Gaelic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8266,7 +8266,7 @@
       "schema": 1,
       "id": "gil",
       "name": "Kiribati (Gilbertese)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8322,7 +8322,7 @@
       "schema": 1,
       "id": "gl",
       "name": "Galician",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8388,7 +8388,7 @@
       "schema": 1,
       "id": "glk",
       "name": "Gilaki",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8453,7 +8453,7 @@
       "schema": 1,
       "id": "glv",
       "name": "Manx",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8509,7 +8509,7 @@
       "schema": 1,
       "id": "gmv",
       "name": "Gamo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8585,7 +8585,7 @@
       "schema": 1,
       "id": "gn",
       "name": "Guarani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8641,7 +8641,7 @@
       "schema": 1,
       "id": "gor",
       "name": "Gorontalo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8697,7 +8697,7 @@
       "schema": 1,
       "id": "gpe",
       "name": "Ghanaian Pidgin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8753,7 +8753,7 @@
       "schema": 1,
       "id": "grt",
       "name": "Garo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8809,7 +8809,7 @@
       "schema": 1,
       "id": "grt-Beng",
       "name": "Garo (Bengali script)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8886,7 +8886,7 @@
       "schema": 1,
       "id": "gsw",
       "name": "Alemannic (Swiss German, Alsatian)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -8942,7 +8942,7 @@
       "schema": 1,
       "id": "gu",
       "name": "Gujarati",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9035,7 +9035,7 @@
       "schema": 1,
       "id": "guc",
       "name": "Wayuu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9091,7 +9091,7 @@
       "schema": 1,
       "id": "gur",
       "name": "Farefare",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9147,7 +9147,7 @@
       "schema": 1,
       "id": "gux",
       "name": "Gourmanché",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9203,7 +9203,7 @@
       "schema": 1,
       "id": "guz",
       "name": "Gusii",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9259,7 +9259,7 @@
       "schema": 1,
       "id": "gvl",
       "name": "Gulay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9315,7 +9315,7 @@
       "schema": 1,
       "id": "ha",
       "name": "Hausa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9371,7 +9371,7 @@
       "schema": 1,
       "id": "hac",
       "name": "Gorani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9436,7 +9436,7 @@
       "schema": 1,
       "id": "hak",
       "name": "Hakka",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9492,7 +9492,7 @@
       "schema": 1,
       "id": "haw",
       "name": "Hawaiian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9548,7 +9548,7 @@
       "schema": 1,
       "id": "he",
       "name": "Hebrew",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9614,7 +9614,7 @@
       "schema": 1,
       "id": "heh",
       "name": "Hehe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9670,7 +9670,7 @@
       "schema": 1,
       "id": "hi",
       "name": "Hindi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9777,7 +9777,7 @@
       "schema": 1,
       "id": "hi-Latn",
       "name": "Hinglish (Hindi in Latin letters)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9843,7 +9843,7 @@
       "schema": 1,
       "id": "hif",
       "name": "Fiji Hindi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9899,7 +9899,7 @@
       "schema": 1,
       "id": "hil",
       "name": "Hiligaynon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -9955,7 +9955,7 @@
       "schema": 1,
       "id": "hlb",
       "name": "Halbi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10052,7 +10052,7 @@
       "schema": 1,
       "id": "hne",
       "name": "Chhattisgarhi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10149,7 +10149,7 @@
       "schema": 1,
       "id": "hnn",
       "name": "Hanunoo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10205,7 +10205,7 @@
       "schema": 1,
       "id": "ho",
       "name": "Hiri Motu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10261,7 +10261,7 @@
       "schema": 1,
       "id": "hr",
       "name": "Croatian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10327,7 +10327,7 @@
       "schema": 1,
       "id": "hrx",
       "name": "Hunsrik",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10383,7 +10383,7 @@
       "schema": 1,
       "id": "hsb",
       "name": "Upper Sorbian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10439,7 +10439,7 @@
       "schema": 1,
       "id": "ht",
       "name": "Haitian Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10495,7 +10495,7 @@
       "schema": 1,
       "id": "hu",
       "name": "Hungarian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10561,7 +10561,7 @@
       "schema": 1,
       "id": "hvn",
       "name": "Hawu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10617,7 +10617,7 @@
       "schema": 1,
       "id": "hwc",
       "name": "Hawaiian Pidgin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10673,7 +10673,7 @@
       "schema": 1,
       "id": "hy",
       "name": "Armenian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10760,7 +10760,7 @@
       "schema": 1,
       "id": "ia",
       "name": "Interlingua",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10816,7 +10816,7 @@
       "schema": 1,
       "id": "iba",
       "name": "Iban",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10872,7 +10872,7 @@
       "schema": 1,
       "id": "ibb",
       "name": "Ibibio",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10928,7 +10928,7 @@
       "schema": 1,
       "id": "id",
       "name": "Indonesian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -10994,7 +10994,7 @@
       "schema": 1,
       "id": "ig",
       "name": "Igbo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11050,7 +11050,7 @@
       "schema": 1,
       "id": "igl",
       "name": "Igala",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11106,7 +11106,7 @@
       "schema": 1,
       "id": "ii",
       "name": "Nuosu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11191,7 +11191,7 @@
       "schema": 1,
       "id": "ilo",
       "name": "Iloko (Ilocano)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11247,7 +11247,7 @@
       "schema": 1,
       "id": "inh",
       "name": "Ingush",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11303,7 +11303,7 @@
       "schema": 1,
       "id": "is",
       "name": "Icelandic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11369,7 +11369,7 @@
       "schema": 1,
       "id": "iso",
       "name": "Isoko",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11425,7 +11425,7 @@
       "schema": 1,
       "id": "it",
       "name": "Italian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11491,7 +11491,7 @@
       "schema": 1,
       "id": "iu",
       "name": "Inuktitut",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11547,7 +11547,7 @@
       "schema": 1,
       "id": "ium",
       "name": "Iu Mien",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11603,7 +11603,7 @@
       "schema": 1,
       "id": "jam",
       "name": "Jamaican Patois",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11659,7 +11659,7 @@
       "schema": 1,
       "id": "jax",
       "name": "Jambi Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11715,7 +11715,7 @@
       "schema": 1,
       "id": "jv",
       "name": "Javanese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11771,7 +11771,7 @@
       "schema": 1,
       "id": "ka",
       "name": "Georgian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11837,7 +11837,7 @@
       "schema": 1,
       "id": "kaa",
       "name": "Karakalpak",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11893,7 +11893,7 @@
       "schema": 1,
       "id": "kab",
       "name": "Kabyle",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -11959,7 +11959,7 @@
       "schema": 1,
       "id": "kac",
       "name": "Jingpho (Kachin)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12015,7 +12015,7 @@
       "schema": 1,
       "id": "kam",
       "name": "Kamba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12071,7 +12071,7 @@
       "schema": 1,
       "id": "kbd",
       "name": "Kabardian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12127,7 +12127,7 @@
       "schema": 1,
       "id": "kbp",
       "name": "Kabiye",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12193,7 +12193,7 @@
       "schema": 1,
       "id": "kde",
       "name": "Makonde",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12249,7 +12249,7 @@
       "schema": 1,
       "id": "kea",
       "name": "Cape Verdean Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12305,7 +12305,7 @@
       "schema": 1,
       "id": "kek",
       "name": "Q'eqchi'",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12361,7 +12361,7 @@
       "schema": 1,
       "id": "kfq",
       "name": "Korku",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12458,7 +12458,7 @@
       "schema": 1,
       "id": "kfy",
       "name": "Kumaoni",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12555,7 +12555,7 @@
       "schema": 1,
       "id": "kg",
       "name": "Kongo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12611,7 +12611,7 @@
       "schema": 1,
       "id": "kha",
       "name": "Khasi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12667,7 +12667,7 @@
       "schema": 1,
       "id": "khw",
       "name": "Khowar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12764,7 +12764,7 @@
       "schema": 1,
       "id": "ki",
       "name": "Kikuyu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12820,7 +12820,7 @@
       "schema": 1,
       "id": "kiu",
       "name": "Kirmanjki (Northern Zazaki)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12876,7 +12876,7 @@
       "schema": 1,
       "id": "kj",
       "name": "Kwanyama",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12932,7 +12932,7 @@
       "schema": 1,
       "id": "kjp",
       "name": "Eastern Pwo Karen",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -12999,7 +12999,7 @@
       "schema": 1,
       "id": "kk",
       "name": "Kazakh",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13055,7 +13055,7 @@
       "schema": 1,
       "id": "kl",
       "name": "Greenlandic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13111,7 +13111,7 @@
       "schema": 1,
       "id": "km",
       "name": "Khmer",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13188,7 +13188,7 @@
       "schema": 1,
       "id": "kmb",
       "name": "Kimbundu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13244,7 +13244,7 @@
       "schema": 1,
       "id": "kn",
       "name": "Kannada",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13337,7 +13337,7 @@
       "schema": 1,
       "id": "knc",
       "name": "Kanuri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13393,7 +13393,7 @@
       "schema": 1,
       "id": "kne",
       "name": "Kankanaey",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13449,7 +13449,7 @@
       "schema": 1,
       "id": "koi",
       "name": "Komi-Permyak",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13505,7 +13505,7 @@
       "schema": 1,
       "id": "kok",
       "name": "Konkani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13607,7 +13607,7 @@
       "schema": 1,
       "id": "koo",
       "name": "Konzo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13663,7 +13663,7 @@
       "schema": 1,
       "id": "kpv",
       "name": "Komi-Zyrian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13719,7 +13719,7 @@
       "schema": 1,
       "id": "krc",
       "name": "Karachay-Balkar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13775,7 +13775,7 @@
       "schema": 1,
       "id": "kri",
       "name": "Krio",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13831,7 +13831,7 @@
       "schema": 1,
       "id": "krj",
       "name": "Kinaray-a",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13887,7 +13887,7 @@
       "schema": 1,
       "id": "krl",
       "name": "Karelian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -13943,7 +13943,7 @@
       "schema": 1,
       "id": "kru",
       "name": "Kurukh",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14040,7 +14040,7 @@
       "schema": 1,
       "id": "ks",
       "name": "Kashmiri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14142,7 +14142,7 @@
       "schema": 1,
       "id": "ksh",
       "name": "Kölsch",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14198,7 +14198,7 @@
       "schema": 1,
       "id": "ksw",
       "name": "Sgaw Karen",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14274,7 +14274,7 @@
       "schema": 1,
       "id": "ktu",
       "name": "Kituba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14330,7 +14330,7 @@
       "schema": 1,
       "id": "ku",
       "name": "Kurdish (Kurmanji)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14396,7 +14396,7 @@
       "schema": 1,
       "id": "kum",
       "name": "Kumyk",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14452,7 +14452,7 @@
       "schema": 1,
       "id": "kwy",
       "name": "Koongo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14508,7 +14508,7 @@
       "schema": 1,
       "id": "ky",
       "name": "Kyrgyz",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14564,7 +14564,7 @@
       "schema": 1,
       "id": "la",
       "name": "Latin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14620,7 +14620,7 @@
       "schema": 1,
       "id": "lad",
       "name": "Ladino (Judaeo-Spanish)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14676,7 +14676,7 @@
       "schema": 1,
       "id": "laj",
       "name": "Lango",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14732,7 +14732,7 @@
       "schema": 1,
       "id": "lb",
       "name": "Luxembourgish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14788,7 +14788,7 @@
       "schema": 1,
       "id": "lbe",
       "name": "Lak",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14844,7 +14844,7 @@
       "schema": 1,
       "id": "lew",
       "name": "Ledo Kaili",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14900,7 +14900,7 @@
       "schema": 1,
       "id": "lez",
       "name": "Lezgian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -14956,7 +14956,7 @@
       "schema": 1,
       "id": "lg",
       "name": "Luganda",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15012,7 +15012,7 @@
       "schema": 1,
       "id": "lgg",
       "name": "Lugbara",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15068,7 +15068,7 @@
       "schema": 1,
       "id": "lhu",
       "name": "Lahu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15124,7 +15124,7 @@
       "schema": 1,
       "id": "li",
       "name": "Limburgish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15180,7 +15180,7 @@
       "schema": 1,
       "id": "lij",
       "name": "Ligurian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15236,7 +15236,7 @@
       "schema": 1,
       "id": "liv",
       "name": "Livonian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15292,7 +15292,7 @@
       "schema": 1,
       "id": "ljp",
       "name": "Lampung Api",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15348,7 +15348,7 @@
       "schema": 1,
       "id": "lld",
       "name": "Ladin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15404,7 +15404,7 @@
       "schema": 1,
       "id": "lmo",
       "name": "Lombard",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15460,7 +15460,7 @@
       "schema": 1,
       "id": "ln",
       "name": "Lingala",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15516,7 +15516,7 @@
       "schema": 1,
       "id": "lo",
       "name": "Lao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15619,7 +15619,7 @@
       "schema": 1,
       "id": "lt",
       "name": "Lithuanian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15685,7 +15685,7 @@
       "schema": 1,
       "id": "ltg",
       "name": "Latgalian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15741,7 +15741,7 @@
       "schema": 1,
       "id": "lu",
       "name": "Luba-Katanga (Kiluba)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15797,7 +15797,7 @@
       "schema": 1,
       "id": "lua",
       "name": "Luba-Kasai (Tshiluba)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15853,7 +15853,7 @@
       "schema": 1,
       "id": "luo",
       "name": "Luo (Dholuo)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15909,7 +15909,7 @@
       "schema": 1,
       "id": "lus",
       "name": "Mizo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -15965,7 +15965,7 @@
       "schema": 1,
       "id": "lv",
       "name": "Latvian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16031,7 +16031,7 @@
       "schema": 1,
       "id": "mad",
       "name": "Madurese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16087,7 +16087,7 @@
       "schema": 1,
       "id": "mag",
       "name": "Magahi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16194,7 +16194,7 @@
       "schema": 1,
       "id": "mai",
       "name": "Maithili",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16296,7 +16296,7 @@
       "schema": 1,
       "id": "mak",
       "name": "Makassarese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16352,7 +16352,7 @@
       "schema": 1,
       "id": "mas",
       "name": "Maasai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16408,7 +16408,7 @@
       "schema": 1,
       "id": "mdf",
       "name": "Moksha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16464,7 +16464,7 @@
       "schema": 1,
       "id": "men",
       "name": "Mende",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16520,7 +16520,7 @@
       "schema": 1,
       "id": "mer",
       "name": "Meru",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16576,7 +16576,7 @@
       "schema": 1,
       "id": "mfa",
       "name": "Kelantan-Pattani Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16632,7 +16632,7 @@
       "schema": 1,
       "id": "mfp",
       "name": "Makassar Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16688,7 +16688,7 @@
       "schema": 1,
       "id": "mg",
       "name": "Malagasy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16744,7 +16744,7 @@
       "schema": 1,
       "id": "mgh",
       "name": "Makhuwa-Meetto",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16800,7 +16800,7 @@
       "schema": 1,
       "id": "mhr",
       "name": "Meadow Mari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16856,7 +16856,7 @@
       "schema": 1,
       "id": "mi",
       "name": "Māori",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16912,7 +16912,7 @@
       "schema": 1,
       "id": "min",
       "name": "Minangkabau",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -16978,7 +16978,7 @@
       "schema": 1,
       "id": "mjl",
       "name": "Mandeali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17075,7 +17075,7 @@
       "schema": 1,
       "id": "mk",
       "name": "Macedonian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17141,7 +17141,7 @@
       "schema": 1,
       "id": "mkw",
       "name": "Kituba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17206,7 +17206,7 @@
       "schema": 1,
       "id": "ml",
       "name": "Malayalam",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17303,7 +17303,7 @@
       "schema": 1,
       "id": "mn",
       "name": "Mongolian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17380,7 +17380,7 @@
       "schema": 1,
       "id": "mni",
       "name": "Meitei",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17482,7 +17482,7 @@
       "schema": 1,
       "id": "mni-Beng",
       "name": "Meitei (Bengali script)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17584,7 +17584,7 @@
       "schema": 1,
       "id": "mnk",
       "name": "Mandinka",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17640,7 +17640,7 @@
       "schema": 1,
       "id": "mnw",
       "name": "Mon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17707,7 +17707,7 @@
       "schema": 1,
       "id": "mos",
       "name": "Mossi (Mooré)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17763,7 +17763,7 @@
       "schema": 1,
       "id": "mqj",
       "name": "Mamasa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17819,7 +17819,7 @@
       "schema": 1,
       "id": "mr",
       "name": "Marathi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17926,7 +17926,7 @@
       "schema": 1,
       "id": "mrj",
       "name": "Hill Mari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -17982,7 +17982,7 @@
       "schema": 1,
       "id": "mrw",
       "name": "Maranao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18038,7 +18038,7 @@
       "schema": 1,
       "id": "ms",
       "name": "Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18104,7 +18104,7 @@
       "schema": 1,
       "id": "mt",
       "name": "Maltese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18160,7 +18160,7 @@
       "schema": 1,
       "id": "mui",
       "name": "Musi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18216,7 +18216,7 @@
       "schema": 1,
       "id": "mww",
       "name": "Hmong Daw (White Hmong)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18272,7 +18272,7 @@
       "schema": 1,
       "id": "my",
       "name": "Burmese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18354,7 +18354,7 @@
       "schema": 1,
       "id": "myv",
       "name": "Erzya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18410,7 +18410,7 @@
       "schema": 1,
       "id": "myx",
       "name": "Masaaba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18466,7 +18466,7 @@
       "schema": 1,
       "id": "mzn",
       "name": "Mazandarani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18522,7 +18522,7 @@
       "schema": 1,
       "id": "nah",
       "name": "Nahuatl",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18578,7 +18578,7 @@
       "schema": 1,
       "id": "nan",
       "name": "Southern Min",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18634,7 +18634,7 @@
       "schema": 1,
       "id": "nap",
       "name": "Neapolitan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18690,7 +18690,7 @@
       "schema": 1,
       "id": "nd",
       "name": "Northern Ndebele",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18746,7 +18746,7 @@
       "schema": 1,
       "id": "ndc",
       "name": "Ndau",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18802,7 +18802,7 @@
       "schema": 1,
       "id": "nds",
       "name": "Low German",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18858,7 +18858,7 @@
       "schema": 1,
       "id": "ne",
       "name": "Nepali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -18951,7 +18951,7 @@
       "schema": 1,
       "id": "new",
       "name": "Newari (Nepal Bhasa)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19058,7 +19058,7 @@
       "schema": 1,
       "id": "ng",
       "name": "Ndonga",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19114,7 +19114,7 @@
       "schema": 1,
       "id": "ngl",
       "name": "Lomwe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19170,7 +19170,7 @@
       "schema": 1,
       "id": "nia",
       "name": "Nias",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19226,7 +19226,7 @@
       "schema": 1,
       "id": "nij",
       "name": "Ngaju",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19282,7 +19282,7 @@
       "schema": 1,
       "id": "niu",
       "name": "Niuean",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19338,7 +19338,7 @@
       "schema": 1,
       "id": "nl",
       "name": "Dutch",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19404,7 +19404,7 @@
       "schema": 1,
       "id": "nn",
       "name": "Norwegian Nynorsk",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19460,7 +19460,7 @@
       "schema": 1,
       "id": "no",
       "name": "Norwegian (Bokmål)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19526,7 +19526,7 @@
       "schema": 1,
       "id": "noe",
       "name": "Nimadi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19623,7 +19623,7 @@
       "schema": 1,
       "id": "nr",
       "name": "Southern Ndebele",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19679,7 +19679,7 @@
       "schema": 1,
       "id": "nso",
       "name": "Northern Sotho",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19735,7 +19735,7 @@
       "schema": 1,
       "id": "nup",
       "name": "Nupe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19800,7 +19800,7 @@
       "schema": 1,
       "id": "ny",
       "name": "Chichewa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19856,7 +19856,7 @@
       "schema": 1,
       "id": "nyf",
       "name": "Giryama",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19912,7 +19912,7 @@
       "schema": 1,
       "id": "nyn",
       "name": "Nkore",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -19968,7 +19968,7 @@
       "schema": 1,
       "id": "nyy",
       "name": "Nyakyusa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20024,7 +20024,7 @@
       "schema": 1,
       "id": "oc",
       "name": "Occitan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20090,7 +20090,7 @@
       "schema": 1,
       "id": "ojb",
       "name": "Northwestern Ojibwe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20155,7 +20155,7 @@
       "schema": 1,
       "id": "olo",
       "name": "Livvi-Karelian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20211,7 +20211,7 @@
       "schema": 1,
       "id": "om",
       "name": "Oromo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20267,7 +20267,7 @@
       "schema": 1,
       "id": "or",
       "name": "Odia",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20360,7 +20360,7 @@
       "schema": 1,
       "id": "os",
       "name": "Ossetian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20426,7 +20426,7 @@
       "schema": 1,
       "id": "otw",
       "name": "Ottawa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20482,7 +20482,7 @@
       "schema": 1,
       "id": "pa",
       "name": "Punjabi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20579,7 +20579,7 @@
       "schema": 1,
       "id": "pag",
       "name": "Pangasinan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20635,7 +20635,7 @@
       "schema": 1,
       "id": "pam",
       "name": "Kapampangan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20691,7 +20691,7 @@
       "schema": 1,
       "id": "pap",
       "name": "Papiamento",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20747,7 +20747,7 @@
       "schema": 1,
       "id": "pcd",
       "name": "Picard",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20803,7 +20803,7 @@
       "schema": 1,
       "id": "pcm",
       "name": "Nigerian Pidgin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20869,7 +20869,7 @@
       "schema": 1,
       "id": "pfl",
       "name": "Palatine German",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20925,7 +20925,7 @@
       "schema": 1,
       "id": "pl",
       "name": "Polish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -20991,7 +20991,7 @@
       "schema": 1,
       "id": "pmf",
       "name": "Pamona",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21047,7 +21047,7 @@
       "schema": 1,
       "id": "pms",
       "name": "Piedmontese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21103,7 +21103,7 @@
       "schema": 1,
       "id": "pnb",
       "name": "Western Punjabi (Shahmukhi)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21200,7 +21200,7 @@
       "schema": 1,
       "id": "pnt",
       "name": "Pontic Greek",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21256,7 +21256,7 @@
       "schema": 1,
       "id": "ps",
       "name": "Pashto",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21349,7 +21349,7 @@
       "schema": 1,
       "id": "pt",
       "name": "Portuguese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21437,7 +21437,7 @@
       "schema": 1,
       "id": "qu",
       "name": "Quechua",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21493,7 +21493,7 @@
       "schema": 1,
       "id": "quc",
       "name": "K'iche'",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21549,7 +21549,7 @@
       "schema": 1,
       "id": "qug",
       "name": "Kichwa (Chimborazo)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21605,7 +21605,7 @@
       "schema": 1,
       "id": "quh",
       "name": "South Bolivian Quechua",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21661,7 +21661,7 @@
       "schema": 1,
       "id": "quy",
       "name": "Ayacucho Quechua",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21717,7 +21717,7 @@
       "schema": 1,
       "id": "quz",
       "name": "Cusco Quechua",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21773,7 +21773,7 @@
       "schema": 1,
       "id": "raj",
       "name": "Rajasthani (Marwari)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21870,7 +21870,7 @@
       "schema": 1,
       "id": "rcf",
       "name": "Réunion Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21926,7 +21926,7 @@
       "schema": 1,
       "id": "rki",
       "name": "Arakanese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -21993,7 +21993,7 @@
       "schema": 1,
       "id": "rkt",
       "name": "Rangpuri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22090,7 +22090,7 @@
       "schema": 1,
       "id": "rm",
       "name": "Romansh",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22146,7 +22146,7 @@
       "schema": 1,
       "id": "rmn",
       "name": "Balkan Romani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22202,7 +22202,7 @@
       "schema": 1,
       "id": "rmy",
       "name": "Vlax Romani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22258,7 +22258,7 @@
       "schema": 1,
       "id": "rn",
       "name": "Kirundi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22314,7 +22314,7 @@
       "schema": 1,
       "id": "ro",
       "name": "Romanian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22380,7 +22380,7 @@
       "schema": 1,
       "id": "ru",
       "name": "Russian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22446,7 +22446,7 @@
       "schema": 1,
       "id": "rue",
       "name": "Rusyn",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22502,7 +22502,7 @@
       "schema": 1,
       "id": "rw",
       "name": "Kinyarwanda",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22558,7 +22558,7 @@
       "schema": 1,
       "id": "sa",
       "name": "Sanskrit",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22660,7 +22660,7 @@
       "schema": 1,
       "id": "sah",
       "name": "Sakha (Yakut)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22716,7 +22716,7 @@
       "schema": 1,
       "id": "sas",
       "name": "Sasak",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22772,7 +22772,7 @@
       "schema": 1,
       "id": "sat",
       "name": "Santali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22849,7 +22849,7 @@
       "schema": 1,
       "id": "sc",
       "name": "Sardinian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22905,7 +22905,7 @@
       "schema": 1,
       "id": "scn",
       "name": "Sicilian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -22961,7 +22961,7 @@
       "schema": 1,
       "id": "sco",
       "name": "Scots",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23017,7 +23017,7 @@
       "schema": 1,
       "id": "sd",
       "name": "Sindhi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23114,7 +23114,7 @@
       "schema": 1,
       "id": "sd-Deva",
       "name": "Sindhi (Devanagari)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23207,7 +23207,7 @@
       "schema": 1,
       "id": "sda",
       "name": "Toraja-Sa'dan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23263,7 +23263,7 @@
       "schema": 1,
       "id": "sdc",
       "name": "Sassarese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23319,7 +23319,7 @@
       "schema": 1,
       "id": "sdh",
       "name": "Southern Kurdish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23375,7 +23375,7 @@
       "schema": 1,
       "id": "seh",
       "name": "Sena",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23431,7 +23431,7 @@
       "schema": 1,
       "id": "sg",
       "name": "Sango",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23487,7 +23487,7 @@
       "schema": 1,
       "id": "sgc",
       "name": "Kipsigis",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23543,7 +23543,7 @@
       "schema": 1,
       "id": "sgj",
       "name": "Surgujia",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23608,7 +23608,7 @@
       "schema": 1,
       "id": "sgs",
       "name": "Samogitian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23664,7 +23664,7 @@
       "schema": 1,
       "id": "shn",
       "name": "Shan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23731,7 +23731,7 @@
       "schema": 1,
       "id": "si",
       "name": "Sinhala",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23828,7 +23828,7 @@
       "schema": 1,
       "id": "sid",
       "name": "Sidamo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23884,7 +23884,7 @@
       "schema": 1,
       "id": "sjp",
       "name": "Surjapuri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -23981,7 +23981,7 @@
       "schema": 1,
       "id": "sk",
       "name": "Slovak",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24047,7 +24047,7 @@
       "schema": 1,
       "id": "skg",
       "name": "Sakalava Malagasy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24103,7 +24103,7 @@
       "schema": 1,
       "id": "skr",
       "name": "Saraiki",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24200,7 +24200,7 @@
       "schema": 1,
       "id": "sl",
       "name": "Slovenian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24256,7 +24256,7 @@
       "schema": 1,
       "id": "sm",
       "name": "Samoan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24312,7 +24312,7 @@
       "schema": 1,
       "id": "sme",
       "name": "Northern Sami",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24368,7 +24368,7 @@
       "schema": 1,
       "id": "sn",
       "name": "Shona",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24424,7 +24424,7 @@
       "schema": 1,
       "id": "so",
       "name": "Somali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24480,7 +24480,7 @@
       "schema": 1,
       "id": "sop",
       "name": "Songe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24536,7 +24536,7 @@
       "schema": 1,
       "id": "spp",
       "name": "Supyire",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24592,7 +24592,7 @@
       "schema": 1,
       "id": "sq",
       "name": "Albanian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24648,7 +24648,7 @@
       "schema": 1,
       "id": "sr",
       "name": "Serbian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24714,7 +24714,7 @@
       "schema": 1,
       "id": "sr-Latn",
       "name": "Serbian (Latin)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24770,7 +24770,7 @@
       "schema": 1,
       "id": "srn",
       "name": "Sranan Tongo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24826,7 +24826,7 @@
       "schema": 1,
       "id": "ss",
       "name": "Swati",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24882,7 +24882,7 @@
       "schema": 1,
       "id": "st",
       "name": "Southern Sotho",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24938,7 +24938,7 @@
       "schema": 1,
       "id": "su",
       "name": "Sundanese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -24994,7 +24994,7 @@
       "schema": 1,
       "id": "suk",
       "name": "Sukuma",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25050,7 +25050,7 @@
       "schema": 1,
       "id": "sv",
       "name": "Swedish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25116,7 +25116,7 @@
       "schema": 1,
       "id": "sw",
       "name": "Swahili",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25172,7 +25172,7 @@
       "schema": 1,
       "id": "syl-Sylo",
       "name": "Sylheti (Syloti Nagri)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25247,7 +25247,7 @@
       "schema": 1,
       "id": "syr",
       "name": "Syriac",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25303,7 +25303,7 @@
       "schema": 1,
       "id": "szl",
       "name": "Silesian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25359,7 +25359,7 @@
       "schema": 1,
       "id": "ta",
       "name": "Tamil",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25456,7 +25456,7 @@
       "schema": 1,
       "id": "tab",
       "name": "Tabasaran",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25512,7 +25512,7 @@
       "schema": 1,
       "id": "tcy",
       "name": "Tulu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25609,7 +25609,7 @@
       "schema": 1,
       "id": "tdd",
       "name": "Tai Nuea",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25674,7 +25674,7 @@
       "schema": 1,
       "id": "tdx",
       "name": "Tandroy-Mahafaly Malagasy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25730,7 +25730,7 @@
       "schema": 1,
       "id": "te",
       "name": "Telugu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25827,7 +25827,7 @@
       "schema": 1,
       "id": "teo",
       "name": "Teso",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25883,7 +25883,7 @@
       "schema": 1,
       "id": "tet",
       "name": "Tetum",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25939,7 +25939,7 @@
       "schema": 1,
       "id": "tg",
       "name": "Tajik",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -25995,7 +25995,7 @@
       "schema": 1,
       "id": "th",
       "name": "Thai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26082,7 +26082,7 @@
       "schema": 1,
       "id": "ti",
       "name": "Tigrinya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26138,7 +26138,7 @@
       "schema": 1,
       "id": "tiv",
       "name": "Tiv",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26194,7 +26194,7 @@
       "schema": 1,
       "id": "tk",
       "name": "Turkmen",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26250,7 +26250,7 @@
       "schema": 1,
       "id": "tkl",
       "name": "Tokelauan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26306,7 +26306,7 @@
       "schema": 1,
       "id": "tll",
       "name": "Tetela",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26362,7 +26362,7 @@
       "schema": 1,
       "id": "tly",
       "name": "Talysh",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26418,7 +26418,7 @@
       "schema": 1,
       "id": "tn",
       "name": "Tswana",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26474,7 +26474,7 @@
       "schema": 1,
       "id": "to",
       "name": "Tongan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26530,7 +26530,7 @@
       "schema": 1,
       "id": "tpi",
       "name": "Tok Pisin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26586,7 +26586,7 @@
       "schema": 1,
       "id": "tr",
       "name": "Turkish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26652,7 +26652,7 @@
       "schema": 1,
       "id": "trp",
       "name": "Kokborok",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26708,7 +26708,7 @@
       "schema": 1,
       "id": "ts",
       "name": "Tsonga",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26764,7 +26764,7 @@
       "schema": 1,
       "id": "tsc",
       "name": "Tswa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26820,7 +26820,7 @@
       "schema": 1,
       "id": "tsg",
       "name": "Tausug",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26876,7 +26876,7 @@
       "schema": 1,
       "id": "tt",
       "name": "Tatar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26942,7 +26942,7 @@
       "schema": 1,
       "id": "ttj",
       "name": "Tooro",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -26998,7 +26998,7 @@
       "schema": 1,
       "id": "tum",
       "name": "Tumbuka",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27054,7 +27054,7 @@
       "schema": 1,
       "id": "tuv",
       "name": "Turkana",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27110,7 +27110,7 @@
       "schema": 1,
       "id": "tvl",
       "name": "Tuvaluan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27166,7 +27166,7 @@
       "schema": 1,
       "id": "ty",
       "name": "Tahitian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27222,7 +27222,7 @@
       "schema": 1,
       "id": "tyv",
       "name": "Tuvan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27278,7 +27278,7 @@
       "schema": 1,
       "id": "udm",
       "name": "Udmurt",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27334,7 +27334,7 @@
       "schema": 1,
       "id": "ug",
       "name": "Uyghur",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27400,7 +27400,7 @@
       "schema": 1,
       "id": "uk",
       "name": "Ukrainian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27466,7 +27466,7 @@
       "schema": 1,
       "id": "umb",
       "name": "Umbundu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27522,7 +27522,7 @@
       "schema": 1,
       "id": "unr",
       "name": "Mundari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27578,7 +27578,7 @@
       "schema": 1,
       "id": "ur",
       "name": "Urdu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27675,7 +27675,7 @@
       "schema": 1,
       "id": "uz",
       "name": "Uzbek",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27731,7 +27731,7 @@
       "schema": 1,
       "id": "vai",
       "name": "Vai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27806,7 +27806,7 @@
       "schema": 1,
       "id": "ve",
       "name": "Venda",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27862,7 +27862,7 @@
       "schema": 1,
       "id": "vec",
       "name": "Venetian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27918,7 +27918,7 @@
       "schema": 1,
       "id": "vel",
       "name": "Veluws",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -27974,7 +27974,7 @@
       "schema": 1,
       "id": "vep",
       "name": "Veps",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28030,7 +28030,7 @@
       "schema": 1,
       "id": "vi",
       "name": "Vietnamese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28096,7 +28096,7 @@
       "schema": 1,
       "id": "vls",
       "name": "West Flemish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28152,7 +28152,7 @@
       "schema": 1,
       "id": "vmf",
       "name": "East Franconian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28208,7 +28208,7 @@
       "schema": 1,
       "id": "vmw",
       "name": "Makhuwa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28264,7 +28264,7 @@
       "schema": 1,
       "id": "vro",
       "name": "Võro",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28320,7 +28320,7 @@
       "schema": 1,
       "id": "wa",
       "name": "Walloon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28376,7 +28376,7 @@
       "schema": 1,
       "id": "wal",
       "name": "Wolaytta",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28432,7 +28432,7 @@
       "schema": 1,
       "id": "war",
       "name": "Waray",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28498,7 +28498,7 @@
       "schema": 1,
       "id": "wo",
       "name": "Wolof",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28554,7 +28554,7 @@
       "schema": 1,
       "id": "wsg",
       "name": "Gondi (Adilabad)",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28651,7 +28651,7 @@
       "schema": 1,
       "id": "xal",
       "name": "Kalmyk",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28707,7 +28707,7 @@
       "schema": 1,
       "id": "xh",
       "name": "Xhosa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28763,7 +28763,7 @@
       "schema": 1,
       "id": "xmf",
       "name": "Mingrelian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28819,7 +28819,7 @@
       "schema": 1,
       "id": "xmm",
       "name": "Manado Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28875,7 +28875,7 @@
       "schema": 1,
       "id": "xnr",
       "name": "Kangri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28940,7 +28940,7 @@
       "schema": 1,
       "id": "xon",
       "name": "Konkomba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -28996,7 +28996,7 @@
       "schema": 1,
       "id": "yaf",
       "name": "Yaka",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29052,7 +29052,7 @@
       "schema": 1,
       "id": "yao",
       "name": "Yao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29108,7 +29108,7 @@
       "schema": 1,
       "id": "yi",
       "name": "Yiddish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29185,7 +29185,7 @@
       "schema": 1,
       "id": "yo",
       "name": "Yoruba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29241,7 +29241,7 @@
       "schema": 1,
       "id": "yrk",
       "name": "Nenets",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29297,7 +29297,7 @@
       "schema": 1,
       "id": "yua",
       "name": "Yucatec Maya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29353,7 +29353,7 @@
       "schema": 1,
       "id": "za",
       "name": "Zhuang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29409,7 +29409,7 @@
       "schema": 1,
       "id": "zea",
       "name": "Zeelandic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29465,7 +29465,7 @@
       "schema": 1,
       "id": "zne",
       "name": "Zande",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29521,7 +29521,7 @@
       "schema": 1,
       "id": "zu",
       "name": "Zulu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29577,7 +29577,7 @@
       "schema": 1,
       "id": "rules",
       "name": "Text rules, every language",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29683,7 +29683,7 @@
       "schema": 1,
       "id": "zh-Hans",
       "name": "Chinese (Simplified), Pinyin input",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29751,7 +29751,7 @@
       "schema": 1,
       "id": "zh-Hant",
       "name": "Chinese (Traditional), Zhuyin input",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29798,7 +29798,7 @@
       "schema": 1,
       "id": "yue",
       "name": "Cantonese, Jyutping input",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29852,7 +29852,7 @@
       "schema": 1,
       "id": "ja",
       "name": "Japanese, kana-kanji conversion",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29917,7 +29917,7 @@
       "schema": 1,
       "id": "emoji",
       "name": "Emoji picker and search",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -29955,7 +29955,7 @@
       "schema": 1,
       "id": "offensive",
       "name": "Offensive-word lists, for keeping words off the strip",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30142,7 +30142,7 @@
       "schema": 1,
       "id": "aa",
       "name": "Afar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30179,7 +30179,7 @@
       "schema": 1,
       "id": "adx",
       "name": "Amdo Tibetan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30207,7 +30207,7 @@
       "schema": 1,
       "id": "anw",
       "name": "Anaang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30235,7 +30235,7 @@
       "schema": 1,
       "id": "bah",
       "name": "Bahamian Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30263,7 +30263,7 @@
       "schema": 1,
       "id": "bal",
       "name": "Balochi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30300,7 +30300,7 @@
       "schema": 1,
       "id": "bax",
       "name": "Bamum",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30337,7 +30337,7 @@
       "schema": 1,
       "id": "bbj",
       "name": "Ghomala'",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30365,7 +30365,7 @@
       "schema": 1,
       "id": "bcc",
       "name": "Southern Balochi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30402,7 +30402,7 @@
       "schema": 1,
       "id": "bcq",
       "name": "Bench",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30439,7 +30439,7 @@
       "schema": 1,
       "id": "bft",
       "name": "Balti",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30476,7 +30476,7 @@
       "schema": 1,
       "id": "bfz",
       "name": "Mahasu Pahari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30504,7 +30504,7 @@
       "schema": 1,
       "id": "bgc",
       "name": "Haryanvi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30541,7 +30541,7 @@
       "schema": 1,
       "id": "bgp",
       "name": "Eastern Balochi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30578,7 +30578,7 @@
       "schema": 1,
       "id": "bgx",
       "name": "Balkan Gagauz Turkish",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30606,7 +30606,7 @@
       "schema": 1,
       "id": "bgz",
       "name": "Banggai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30634,7 +30634,7 @@
       "schema": 1,
       "id": "bhb",
       "name": "Bhili",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30662,7 +30662,7 @@
       "schema": 1,
       "id": "bjj",
       "name": "Kannauji",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30690,7 +30690,7 @@
       "schema": 1,
       "id": "bku",
       "name": "Buhid",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30718,7 +30718,7 @@
       "schema": 1,
       "id": "blt",
       "name": "Tai Dam",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30755,7 +30755,7 @@
       "schema": 1,
       "id": "bmm",
       "name": "Northern Betsimisaraka Malagasy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30783,7 +30783,7 @@
       "schema": 1,
       "id": "bom",
       "name": "Berom",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30820,7 +30820,7 @@
       "schema": 1,
       "id": "bqi",
       "name": "Bakhtiari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30857,7 +30857,7 @@
       "schema": 1,
       "id": "btz",
       "name": "Batak Alas-Kluet",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30885,7 +30885,7 @@
       "schema": 1,
       "id": "bud",
       "name": "Ntcham",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30913,7 +30913,7 @@
       "schema": 1,
       "id": "bug",
       "name": "Buginese",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30941,7 +30941,7 @@
       "schema": 1,
       "id": "bxg",
       "name": "Bangala",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30969,7 +30969,7 @@
       "schema": 1,
       "id": "bxk",
       "name": "Bukusu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -30997,7 +30997,7 @@
       "schema": 1,
       "id": "bzc",
       "name": "Southern Betsimisaraka Malagasy",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31025,7 +31025,7 @@
       "schema": 1,
       "id": "ca-valencia",
       "name": "Valencian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31053,7 +31053,7 @@
       "schema": 1,
       "id": "cbk",
       "name": "Chavacano",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31090,7 +31090,7 @@
       "schema": 1,
       "id": "ccp",
       "name": "Chakma",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31127,7 +31127,7 @@
       "schema": 1,
       "id": "cgg",
       "name": "Kiga",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31164,7 +31164,7 @@
       "schema": 1,
       "id": "cho",
       "name": "Choctaw",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31201,7 +31201,7 @@
       "schema": 1,
       "id": "chr",
       "name": "Cherokee",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31229,7 +31229,7 @@
       "schema": 1,
       "id": "cja",
       "name": "Western Cham",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31272,7 +31272,7 @@
       "schema": 1,
       "id": "cjk",
       "name": "Chokwe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31300,7 +31300,7 @@
       "schema": 1,
       "id": "cjm",
       "name": "Eastern Cham",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31337,7 +31337,7 @@
       "schema": 1,
       "id": "cld",
       "name": "Chaldean Neo-Aramaic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31374,7 +31374,7 @@
       "schema": 1,
       "id": "cps",
       "name": "Capiznon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31402,7 +31402,7 @@
       "schema": 1,
       "id": "ctg",
       "name": "Chittagonian",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31430,7 +31430,7 @@
       "schema": 1,
       "id": "cyo",
       "name": "Cuyonon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31458,7 +31458,7 @@
       "schema": 1,
       "id": "dcc",
       "name": "Dakhini",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31486,7 +31486,7 @@
       "schema": 1,
       "id": "dhd",
       "name": "Dhundhari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31514,7 +31514,7 @@
       "schema": 1,
       "id": "drs",
       "name": "Gedeo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31542,7 +31542,7 @@
       "schema": 1,
       "id": "dzg",
       "name": "Dazaga",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31579,7 +31579,7 @@
       "schema": 1,
       "id": "fan",
       "name": "Fang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31616,7 +31616,7 @@
       "schema": 1,
       "id": "fay",
       "name": "Kuhmareyi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31644,7 +31644,7 @@
       "schema": 1,
       "id": "fub",
       "name": "Adamawa Fulfulde",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31681,7 +31681,7 @@
       "schema": 1,
       "id": "fuc",
       "name": "Pulaar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31709,7 +31709,7 @@
       "schema": 1,
       "id": "gay",
       "name": "Gayo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31737,7 +31737,7 @@
       "schema": 1,
       "id": "gbo",
       "name": "Northern Grebo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31765,7 +31765,7 @@
       "schema": 1,
       "id": "gdq",
       "name": "Mehri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31793,7 +31793,7 @@
       "schema": 1,
       "id": "gdx",
       "name": "Godwari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31821,7 +31821,7 @@
       "schema": 1,
       "id": "gez",
       "name": "Ge'ez",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31849,7 +31849,7 @@
       "schema": 1,
       "id": "gjk",
       "name": "Kachi Koli",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31877,7 +31877,7 @@
       "schema": 1,
       "id": "gju",
       "name": "Gujari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31914,7 +31914,7 @@
       "schema": 1,
       "id": "gog",
       "name": "Gogo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31942,7 +31942,7 @@
       "schema": 1,
       "id": "gqr",
       "name": "Gor",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -31979,7 +31979,7 @@
       "schema": 1,
       "id": "gwc",
       "name": "Kalam Kohistani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32016,7 +32016,7 @@
       "schema": 1,
       "id": "gya",
       "name": "Northwest Gbaya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32044,7 +32044,7 @@
       "schema": 1,
       "id": "gyn",
       "name": "Guyanese Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32072,7 +32072,7 @@
       "schema": 1,
       "id": "hae",
       "name": "Eastern Oromo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32100,7 +32100,7 @@
       "schema": 1,
       "id": "haq",
       "name": "Ha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32128,7 +32128,7 @@
       "schema": 1,
       "id": "hay",
       "name": "Haya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32156,7 +32156,7 @@
       "schema": 1,
       "id": "haz",
       "name": "Hazaragi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32193,7 +32193,7 @@
       "schema": 1,
       "id": "hdy",
       "name": "Hadiyya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32221,7 +32221,7 @@
       "schema": 1,
       "id": "hea",
       "name": "Northern Qiandong Miao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32249,7 +32249,7 @@
       "schema": 1,
       "id": "hnd",
       "name": "Southern Hindko",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32286,7 +32286,7 @@
       "schema": 1,
       "id": "hni",
       "name": "Hani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32314,7 +32314,7 @@
       "schema": 1,
       "id": "hno",
       "name": "Northern Hindko",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32351,7 +32351,7 @@
       "schema": 1,
       "id": "hoj",
       "name": "Harauti",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32379,7 +32379,7 @@
       "schema": 1,
       "id": "igb",
       "name": "Ebira",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32416,7 +32416,7 @@
       "schema": 1,
       "id": "ijc",
       "name": "Izon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32444,7 +32444,7 @@
       "schema": 1,
       "id": "itv",
       "name": "Itawit",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32472,7 +32472,7 @@
       "schema": 1,
       "id": "jbo",
       "name": "Lojban",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32509,7 +32509,7 @@
       "schema": 1,
       "id": "kao",
       "name": "Xaasongaxango",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32537,7 +32537,7 @@
       "schema": 1,
       "id": "kbr",
       "name": "Kafa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32565,7 +32565,7 @@
       "schema": 1,
       "id": "kfr",
       "name": "Kutchi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32593,7 +32593,7 @@
       "schema": 1,
       "id": "kge",
       "name": "Komering",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32621,7 +32621,7 @@
       "schema": 1,
       "id": "khb",
       "name": "Tai Lue",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32658,7 +32658,7 @@
       "schema": 1,
       "id": "khg",
       "name": "Khams Tibetan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32686,7 +32686,7 @@
       "schema": 1,
       "id": "kjg",
       "name": "Khmu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32723,7 +32723,7 @@
       "schema": 1,
       "id": "kmz",
       "name": "Khorasani Turkic",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32751,7 +32751,7 @@
       "schema": 1,
       "id": "knn",
       "name": "Maharashtrian Konkani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32779,7 +32779,7 @@
       "schema": 1,
       "id": "ko",
       "name": "Korean, Hangul input",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32807,7 +32807,7 @@
       "schema": 1,
       "id": "ktb",
       "name": "Kambaata",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32835,7 +32835,7 @@
       "schema": 1,
       "id": "kvx",
       "name": "Parkari Koli",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32872,7 +32872,7 @@
       "schema": 1,
       "id": "kxm",
       "name": "Northern Khmer",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32900,7 +32900,7 @@
       "schema": 1,
       "id": "kxu",
       "name": "Kui",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32928,7 +32928,7 @@
       "schema": 1,
       "id": "kyu",
       "name": "Western Kayah",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -32965,7 +32965,7 @@
       "schema": 1,
       "id": "las",
       "name": "Lama",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33002,7 +33002,7 @@
       "schema": 1,
       "id": "led",
       "name": "Lendu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33039,7 +33039,7 @@
       "schema": 1,
       "id": "lep",
       "name": "Lepcha",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33076,7 +33076,7 @@
       "schema": 1,
       "id": "lif",
       "name": "Limbu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33113,7 +33113,7 @@
       "schema": 1,
       "id": "lis",
       "name": "Lisu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33150,7 +33150,7 @@
       "schema": 1,
       "id": "lki",
       "name": "Laki",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33178,7 +33178,7 @@
       "schema": 1,
       "id": "lkt",
       "name": "Lakota",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33215,7 +33215,7 @@
       "schema": 1,
       "id": "lmn",
       "name": "Lambadi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33243,7 +33243,7 @@
       "schema": 1,
       "id": "lon",
       "name": "Malawi Lomwe",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33271,7 +33271,7 @@
       "schema": 1,
       "id": "lrc",
       "name": "Northern Luri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33308,7 +33308,7 @@
       "schema": 1,
       "id": "lrl",
       "name": "Lari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33336,7 +33336,7 @@
       "schema": 1,
       "id": "luz",
       "name": "Southern Luri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33364,7 +33364,7 @@
       "schema": 1,
       "id": "max",
       "name": "North Moluccan Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33392,7 +33392,7 @@
       "schema": 1,
       "id": "mcn",
       "name": "Masana",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33420,7 +33420,7 @@
       "schema": 1,
       "id": "mde",
       "name": "Maba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33457,7 +33457,7 @@
       "schema": 1,
       "id": "mdh",
       "name": "Maguindanao",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33485,7 +33485,7 @@
       "schema": 1,
       "id": "mdr",
       "name": "Mandar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33513,7 +33513,7 @@
       "schema": 1,
       "id": "mel",
       "name": "Central Melanau",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33541,7 +33541,7 @@
       "schema": 1,
       "id": "meo",
       "name": "Kedah Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33569,7 +33569,7 @@
       "schema": 1,
       "id": "mfb",
       "name": "Bangka Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33597,7 +33597,7 @@
       "schema": 1,
       "id": "mfq",
       "name": "Moba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33625,7 +33625,7 @@
       "schema": 1,
       "id": "mhy",
       "name": "Ma'anyan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33653,7 +33653,7 @@
       "schema": 1,
       "id": "mki",
       "name": "Dhatki",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33690,7 +33690,7 @@
       "schema": 1,
       "id": "mmr",
       "name": "Xong",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33718,7 +33718,7 @@
       "schema": 1,
       "id": "mnb",
       "name": "Muna",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33755,7 +33755,7 @@
       "schema": 1,
       "id": "mnp",
       "name": "Northern Min",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33783,7 +33783,7 @@
       "schema": 1,
       "id": "mog",
       "name": "Mongondow",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33811,7 +33811,7 @@
       "schema": 1,
       "id": "mpg",
       "name": "Marba",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33839,7 +33839,7 @@
       "schema": 1,
       "id": "mqy",
       "name": "Manggarai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33867,7 +33867,7 @@
       "schema": 1,
       "id": "msi",
       "name": "Sabah Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33895,7 +33895,7 @@
       "schema": 1,
       "id": "mtq",
       "name": "Muong",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33923,7 +33923,7 @@
       "schema": 1,
       "id": "mtr",
       "name": "Mewari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33951,7 +33951,7 @@
       "schema": 1,
       "id": "mua",
       "name": "Mundang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -33988,7 +33988,7 @@
       "schema": 1,
       "id": "mup",
       "name": "Malvi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34016,7 +34016,7 @@
       "schema": 1,
       "id": "mvp",
       "name": "Duri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34053,7 +34053,7 @@
       "schema": 1,
       "id": "mvy",
       "name": "Indus Kohistani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34090,7 +34090,7 @@
       "schema": 1,
       "id": "mwm",
       "name": "Sar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34118,7 +34118,7 @@
       "schema": 1,
       "id": "nau",
       "name": "Nauruan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34146,7 +34146,7 @@
       "schema": 1,
       "id": "niq",
       "name": "Nandi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34174,7 +34174,7 @@
       "schema": 1,
       "id": "nnb",
       "name": "Nande",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34202,7 +34202,7 @@
       "schema": 1,
       "id": "nod",
       "name": "Northern Thai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34245,7 +34245,7 @@
       "schema": 1,
       "id": "nut",
       "name": "Nung",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34273,7 +34273,7 @@
       "schema": 1,
       "id": "nv",
       "name": "Navajo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34310,7 +34310,7 @@
       "schema": 1,
       "id": "nym",
       "name": "Nyamwezi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34338,7 +34338,7 @@
       "schema": 1,
       "id": "nyo",
       "name": "Nyoro",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34366,7 +34366,7 @@
       "schema": 1,
       "id": "osa",
       "name": "Osage",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34403,7 +34403,7 @@
       "schema": 1,
       "id": "pcc",
       "name": "Bouyei",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34431,7 +34431,7 @@
       "schema": 1,
       "id": "phr",
       "name": "Pahari-Pothwari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34468,7 +34468,7 @@
       "schema": 1,
       "id": "pko",
       "name": "Pokot",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34496,7 +34496,7 @@
       "schema": 1,
       "id": "plk",
       "name": "Kohistani Shina",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34533,7 +34533,7 @@
       "schema": 1,
       "id": "pmy",
       "name": "Papuan Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34570,7 +34570,7 @@
       "schema": 1,
       "id": "pov",
       "name": "Guinea-Bissau Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34607,7 +34607,7 @@
       "schema": 1,
       "id": "prk",
       "name": "Parauk",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34635,7 +34635,7 @@
       "schema": 1,
       "id": "prs",
       "name": "Dari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34672,7 +34672,7 @@
       "schema": 1,
       "id": "pse",
       "name": "Central Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34700,7 +34700,7 @@
       "schema": 1,
       "id": "psh",
       "name": "Southwestern Pashayi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34737,7 +34737,7 @@
       "schema": 1,
       "id": "psi",
       "name": "Southeastern Pashayi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34774,7 +34774,7 @@
       "schema": 1,
       "id": "qxq",
       "name": "Qashqai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34802,7 +34802,7 @@
       "schema": 1,
       "id": "rej",
       "name": "Rejang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34830,7 +34830,7 @@
       "schema": 1,
       "id": "rhg",
       "name": "Rohingya",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34867,7 +34867,7 @@
       "schema": 1,
       "id": "rim",
       "name": "Nyaturu",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34895,7 +34895,7 @@
       "schema": 1,
       "id": "saz",
       "name": "Saurashtra",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34932,7 +34932,7 @@
       "schema": 1,
       "id": "sba",
       "name": "Ngambay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34969,7 +34969,7 @@
       "schema": 1,
       "id": "sck",
       "name": "Sadri",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -34997,7 +34997,7 @@
       "schema": 1,
       "id": "scl",
       "name": "Shina",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35034,7 +35034,7 @@
       "schema": 1,
       "id": "sef",
       "name": "Cebaara Senoufo",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35071,7 +35071,7 @@
       "schema": 1,
       "id": "sgw",
       "name": "Sebat Bet Gurage",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35108,7 +35108,7 @@
       "schema": 1,
       "id": "snk",
       "name": "Soninke",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35145,7 +35145,7 @@
       "schema": 1,
       "id": "sou",
       "name": "Southern Thai",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35173,7 +35173,7 @@
       "schema": 1,
       "id": "srr",
       "name": "Serer",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35210,7 +35210,7 @@
       "schema": 1,
       "id": "stv",
       "name": "Silt'e",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35238,7 +35238,7 @@
       "schema": 1,
       "id": "sty",
       "name": "Siberian Tatar",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35266,7 +35266,7 @@
       "schema": 1,
       "id": "swv",
       "name": "Shekhawati",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35294,7 +35294,7 @@
       "schema": 1,
       "id": "sxu",
       "name": "Upper Saxon",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35322,7 +35322,7 @@
       "schema": 1,
       "id": "syl",
       "name": "Sylheti",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35359,7 +35359,7 @@
       "schema": 1,
       "id": "taj",
       "name": "Eastern Tamang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35396,7 +35396,7 @@
       "schema": 1,
       "id": "tbw",
       "name": "Aborlan Tagbanwa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35433,7 +35433,7 @@
       "schema": 1,
       "id": "tem",
       "name": "Temne",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35470,7 +35470,7 @@
       "schema": 1,
       "id": "tks",
       "name": "Takestani",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35498,7 +35498,7 @@
       "schema": 1,
       "id": "trf",
       "name": "Trinidadian Creole",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35526,7 +35526,7 @@
       "schema": 1,
       "id": "trw",
       "name": "Torwali",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35563,7 +35563,7 @@
       "schema": 1,
       "id": "tts",
       "name": "Isan",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35591,7 +35591,7 @@
       "schema": 1,
       "id": "tyz",
       "name": "Tày",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35619,7 +35619,7 @@
       "schema": 1,
       "id": "und-fonipa",
       "name": "International Phonetic Alphabet",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35656,7 +35656,7 @@
       "schema": 1,
       "id": "uum",
       "name": "Urum",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35684,7 +35684,7 @@
       "schema": 1,
       "id": "vah",
       "name": "Varhadi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35712,7 +35712,7 @@
       "schema": 1,
       "id": "vas",
       "name": "Vasavi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35746,7 +35746,7 @@
       "schema": 1,
       "id": "vkt",
       "name": "Kutai Malay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35774,7 +35774,7 @@
       "schema": 1,
       "id": "wbr",
       "name": "Wagdi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35802,7 +35802,7 @@
       "schema": 1,
       "id": "wes",
       "name": "Cameroon Pidgin",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35830,7 +35830,7 @@
       "schema": 1,
       "id": "wne",
       "name": "Wanetsi",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35858,7 +35858,7 @@
       "schema": 1,
       "id": "wry",
       "name": "Merwari",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35886,7 +35886,7 @@
       "schema": 1,
       "id": "xog",
       "name": "Soga",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35923,7 +35923,7 @@
       "schema": 1,
       "id": "xsr",
       "name": "Sherpa",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35960,7 +35960,7 @@
       "schema": 1,
       "id": "ymm",
       "name": "Maay",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {
@@ -35988,7 +35988,7 @@
       "schema": 1,
       "id": "zyj",
       "name": "Youjiang Zhuang",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "format": 1,
       "components": [
         {

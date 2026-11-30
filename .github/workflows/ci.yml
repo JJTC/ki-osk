@@ -1,10 +1,10 @@
 name: CI
 
-# Gates for ki-osk's core: osk-core, osk-engine and the toolbox.
-# The keyboards built on it gate themselves, each
-# against this repository's main branch checked out beside it: the
-# Wayland daemon in ki-osk-wayland, the Android keyboard in
-# ki-osk-android.
+# Gates for ki-osk's core: osk-core, osk-engine and the toolbox, and
+# that the first two package for crates.io (release.yml publishes them).
+# The keyboards built on it gate themselves, against the osk-core and
+# osk-engine releases they lock: the Wayland daemon in ki-osk-wayland,
+# the Android keyboard in ki-osk-android, the web one in ki-osk-wasm.
 #
 # Everything builds on **Alpine/musl**, in `rust:1.100-alpine`, the image
 # the Wayland daemon's CI and its local check image use too: the kiosk
@@ -96,6 +96,21 @@ jobs:
           rustup target add wasm32-unknown-unknown
           cargo check --locked -p osk-engine --target wasm32-unknown-unknown
 
+  # What release.yml publishes: osk-core and osk-engine packaged as
+  # crates.io will have them, each built from its package alone, the
+  # engine against the packaged core.
+  package:
+    name: package (crates.io)
+    runs-on: ubuntu-latest
+    container: rust:1.100-alpine
+    steps:
+      - uses: actions/checkout@v7
+      - uses: ./.github/actions/setup
+        with:
+          cache-key: package
+      - shell: sh
+        run: cargo publish --dry-run --locked -p osk-core -p osk-engine
+
   # There is no separate MSRV job: Cargo.toml's `rust-version` is equal to
   # the toolchain rust-toolchain.toml pins, so every other job compiles at
   # the MSRV already and a `cargo +<msrv> check` would only duplicate them
@@ -141,6 +156,18 @@ jobs:
             echo "image does not ship $chan; jobs would re-download a toolchain"
             rustup toolchain list
             exit 1; }
+      # osk-engine requires the osk-core released with it.
+      - name: osk-core's version requirement == the workspace's version
+        shell: sh
+        run: |
+          set -eu
+          v=$(sed -n '/^\[workspace.package\]/,/^\[/s/^version *= *"\([^"]*\)".*/\1/p' Cargo.toml)
+          req=$(sed -n 's/^osk-core *=.*version *= *"\([^"]*\)".*/\1/p' Cargo.toml)
+          echo "workspace=$v  osk-core=$req"
+          if [ -z "$v" ] || [ "$v" != "$req" ]; then
+            echo "Cargo.toml: the osk-core dependency's version ($req) != the workspace's ($v)"
+            exit 1
+          fi
 
   supply-chain:
     name: supply chain (advisories + licenses)
@@ -166,6 +193,7 @@ jobs:
           VERSION=0.20.2
           SHA256=9f12ed4c49936e09b48bf862b595cde2fe64fcbd9d74dfacac6131ca824c8d5f
           base=cargo-deny-$VERSION-x86_64-unknown-linux-musl
+          # git: cargo-deny clones the advisory database with it.
           apk add --no-cache curl git
           curl -sSfL -o deny.tar.gz \
             "https://github.com/EmbarkStudios/cargo-deny/releases/download/$VERSION/$base.tar.gz"
@@ -179,8 +207,7 @@ jobs:
         # Four checks, configured in deny.toml: `advisories` (RustSec
         # vulnerabilities + yanked crates, hard fail), `licenses`
         # (explicit permissive allow-list — the code ships MIT),
-        # `bans` (wildcard requirements) and `sources` (crates.io, plus the
-        # one git tag osk-data comes from).
+        # `bans` (wildcard requirements) and `sources` (crates.io only).
         #
         # It can fail with no change to the tree: an advisory published
         # for a locked crate fails it.

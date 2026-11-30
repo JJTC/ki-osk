@@ -8,8 +8,8 @@ licensed: each language's layouts, dictionaries and models come from the
 [ki-osk-lang-content](https://github.com/jjtc/ki-osk-lang-content)
 packs, read where they are installed.
 
-Keyboards built on it, each in its own repository with a checkout of
-this one beside it (`../ki-osk`):
+`osk-core` and `osk-engine` are on crates.io, released together under
+one version. Keyboards built on them, each in its own repository:
 
 - [**ki-osk-wayland**](https://github.com/jjtc/ki-osk-wayland): the Wayland keyboard for kiosks.
 - [**ki-osk-android**](https://github.com/jjtc/ki-osk-android): an Android input method.
@@ -37,8 +37,9 @@ cargo check -p osk-engine --target wasm32-unknown-unknown
 ## Language data
 
 The tree pins one data release in two places that name the same
-version: `Cargo.toml` takes `osk-data` from its git tag, and `lang.lock`
-is that release's `packs.json`, holding every file's sha256.
+version: `Cargo.toml` takes `osk-data` from crates.io at that version,
+and `lang.lock` is that release's `packs.json`, holding every file's
+sha256.
 
 | | |
 |---|---|
@@ -47,11 +48,11 @@ is that release's `packs.json`, holding every file's sha256.
 | `make list-langs` | the packs, their sizes and licences |
 | `make dist-data PACKS="en de emoji"` | stage those packs (default: all), with the data's `NOTICES.md` |
 | `make dist-data LANG_RELEASE=<dir or URL>` | stage from a copy of the release, still checked against `lang.lock` |
-| `make bump-lang LANG_VERSION=X.Y.Z` | move to another release: the `osk-data` tag, `lang.lock` and the fetched data |
+| `make bump-lang LANG_VERSION=X.Y.Z` | move to another release: the `osk-data` version, `lang.lock` and the fetched data |
 | `make eval-predict EVAL=<dir>` | keystroke savings on held-out text, through the suggestion engine |
 
-After `make bump-lang`, run `cargo update -p osk-data` in the keyboards'
-repositories.
+The keyboards move to a data release with the ki-osk release that pins
+it.
 
 Without the data, `cargo build` still works and a keyboard offers the
 numeric keypad alone; `cargo test`, `make dist-data` and `make bench`
@@ -63,7 +64,14 @@ fail, saying to run `make fetch-lang`.
 `rust:1.100-alpine` container: rustfmt, clippy (`-D warnings`), the
 tests over the pinned packs, the wasm32 check of `osk-engine`, a check
 that `rust-version`, `rust-toolchain.toml` and the image name the same
-release, and `cargo deny check` (`deny.toml`).
+release, that `osk-core` and `osk-engine` package for crates.io, and
+`cargo deny check` (`deny.toml`).
+
+## Releases
+
+Pushing a tag `v<version>`, the workspace's version, runs
+`.github/workflows/release.yml`: it publishes `osk-core`, then
+`osk-engine`, to crates.io. The toolbox is not published.
 
 ## Licence
 

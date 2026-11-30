@@ -14,13 +14,13 @@ runs:
   steps:
     # The core links nothing from the system: a C compiler and musl's
     # headers are for the linker and any build script that compiles C.
-    # git is for cargo's git dependency (osk-data, by tag). No fonts and
-    # no libxkbcommon: those are the Wayland daemon's, in ki-osk-wayland.
+    # No fonts and no libxkbcommon: those are the Wayland daemon's, in
+    # ki-osk-wayland.
     - name: Install build dependencies
       shell: sh
       run: |
         set -eu
-        apk add --no-cache musl-dev gcc git
+        apk add --no-cache musl-dev gcc
         # GNU tar and zstd for actions/cache, which saves with options
         # busybox's tar does not have (`--posix`).
         apk add --no-cache tar zstd

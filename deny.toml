@@ -58,19 +58,11 @@ multiple-versions = "warn"
 # A `*` version requirement cannot be audited — it means "whatever the
 # registry served that day".
 wildcards = "deny"
-# ...but the workspace's crates depend on each other by `path` with
-# no `version`, which is technically `*` and is exactly right for a
-# workspace that is never published to crates.io. Exempt those, so the
-# check keeps its teeth for the registry deps it is actually about.
-allow-wildcard-paths = true
 highlight = "all"
 
 [sources]
-# Everything comes from crates.io, except one deliberate git dependency:
-# osk-data, the language-data format, released by tag from the
-# language-content repository together with the data it reads. No other
-# git source and no vendored registry may appear unreviewed.
+# Everything comes from crates.io: no git source and no other registry
+# may appear unreviewed.
 unknown-registry = "deny"
 unknown-git = "deny"
 allow-registry = ["https://github.com/rust-lang/crates.io-index"]
-allow-git = ["https://github.com/jjtc/ki-osk-lang-content"]

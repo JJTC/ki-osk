@@ -390,7 +390,7 @@ checksum = "384b8ab6d37215f3c5301a95a4accb5d64aa607f1fcb26a11b5303878451b4fe"
 
 [[package]]
 name = "osk-core"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "env_logger",
  "flate2",
@@ -406,8 +406,9 @@ dependencies = [
 
 [[package]]
 name = "osk-data"
-version = "0.1.0"
-source = "git+https://github.com/jjtc/ki-osk-lang-content?tag=v0.1.0#0a0b2275248b085eb2e91cd6125f795dbe680095"
+version = "0.1.1"
+source = "registry+https://github.com/rust-lang/crates.io-index"
+checksum = "d8b211d9ebf4a7566ff159b09c9536ef43e3e2975365390cd46a7fdb72a9d8cb"
 dependencies = [
  "flate2",
  "postcard",
@@ -419,7 +420,7 @@ dependencies = [
 
 [[package]]
 name = "osk-engine"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "log",
  "osk-core",
@@ -641,7 +642,7 @@ checksum = "fd3ca314f692efd6c868f8408f53fe444634a845f96c028b97d35f6a1f79f0ee"
 
 [[package]]
 name = "toolbox"
-version = "0.1.0"
+version = "0.1.1"
 dependencies = [
  "anyhow",
  "clap",
