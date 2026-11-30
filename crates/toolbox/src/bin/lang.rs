@@ -160,28 +160,35 @@ impl Release {
     }
 }
 
+/// A URL is shown in angle brackets, so that the punctuation a message
+/// puts after it is not read as part of it.
 impl fmt::Display for Release {
     fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
         match self {
             Self::Dir(dir) => write!(f, "{}", dir.display()),
-            Self::Url(url) => f.write_str(url),
+            Self::Url(url) => write!(f, "<{url}>"),
         }
     }
 }
 
-/// Download `url`, refusing more than `limit` bytes.
+/// Download `url`, refusing more than `limit` bytes. curl retries a
+/// transient failure (a timeout, or an HTTP 408, 429 or 5xx answer) six
+/// times, waiting 1, 2, 4 … 32 seconds between tries, so a release host
+/// that fails for under a minute does not fail a fetch of hundreds of
+/// packs.
 fn curl(url: &str, limit: u64) -> anyhow::Result<Vec<u8>> {
     let out = Command::new("curl")
         .args(["--fail", "--silent", "--show-error", "--location"])
-        .args(["--retry", "3", "--proto", "=https,http"])
+        .args(["--retry", "6", "--proto", "=https,http"])
         .args(["--proto-redir", "=https,http", "--max-filesize"])
         .arg(limit.to_string())
         .arg(url)
         .output()
         .context("running curl, which downloads releases")?;
     if !out.status.success() {
+        // The URL in angle brackets, curl's own words on the next line.
         bail!(
-            "downloading {url}: {}",
+            "downloading <{url}>\n{}",
             String::from_utf8_lossy(&out.stderr).trim()
         );
     }
